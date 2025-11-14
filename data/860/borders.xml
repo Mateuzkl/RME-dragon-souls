@@ -1,0 +1,3736 @@
+﻿<materials>	
+
+
+	<border id="1"> -- Mountain edge border (new) --	
+		<borderitem edge="n"   item="4445"/>
+		<borderitem edge="w"   item="4448"/>
+		<borderitem edge="e"   item="4446"/>
+		<borderitem edge="s"   item="4447"/>
+		<borderitem edge="cnw" item="4449"/>
+		<borderitem edge="cne" item="4450"/>
+		<borderitem edge="cse" item="4451"/>
+		<borderitem edge="csw" item="4452"/>
+		<borderitem edge="dnw" item="4453"/>
+		<borderitem edge="dne" item="4454"/>
+		<borderitem edge="dse" item="4455"/>
+		<borderitem edge="dsw" item="4456"/>
+	</border>
+	
+	<border id="2" group="1"> -- Grass border --
+		<borderitem edge="n"   item="4531"/>
+		<borderitem edge="e"   item="4510"/>
+		<borderitem edge="s"   item="4533"/>
+		<borderitem edge="w"   item="4534"/>
+		<borderitem edge="cnw" item="4524"/>
+		<borderitem edge="cne" item="4536"/>
+		<borderitem edge="csw" item="4504"/>
+		<borderitem edge="cse" item="4538"/>
+		<borderitem edge="dnw" item="4517"/>
+		<borderitem edge="dne" item="4540"/>
+		<borderitem edge="dsw" item="4541"/>
+		<borderitem edge="dse" item="4531"/>
+	</border>
+	
+	<border id="3"> -- Mountain inner border --
+		<borderitem edge="e"   item="4793"/>
+		<borderitem edge="s"   item="4805"/>
+		<borderitem edge="dse" item="1817"/>
+	</border>
+	
+	<border id="4"> -- Flat roof border --
+		<borderitem edge="n"   item="5052"/>
+		<borderitem edge="w"   item="5049"/>
+		<borderitem edge="s"   item="1153"/>
+		<borderitem edge="e"   item="1154"/>
+		<borderitem edge="cnw" item="5050"/>
+		<borderitem edge="cne" item="5054"/>
+		<borderitem edge="csw" item="5048"/>
+		<borderitem edge="cse" item="1962"/>
+		<borderitem edge="dnw" item="5051"/>
+		<borderitem edge="dne" item="5053"/>
+		<borderitem edge="dsw" item="5047"/>
+		<borderitem edge="dse" item="5045"/>
+	</border>
+	
+	<border id="5"> -- Sea border --
+		<borderitem edge="n"   item="4622"/>
+		<borderitem edge="e"   item="4623"/>
+		<borderitem edge="s"   item="633"/>
+		<borderitem edge="w"   item="4636"/>
+		<borderitem edge="cnw" item="4641"/>
+		<borderitem edge="cne" item="4642"/>
+		<borderitem edge="csw" item="4643"/>
+		<borderitem edge="cse" item="4622"/>
+		<borderitem edge="dnw" item="4626"/>
+		<borderitem edge="dne" item="4627"/>
+		<borderitem edge="dsw" item="4628"/>
+		<borderitem edge="dse" item="4629"/>
+	</border>
+	
+	<border id="6"> -- Snow border --
+		<borderitem edge="n"   item="4715"/>
+		<borderitem edge="e"   item="4727"/>
+		<borderitem edge="s"   item="4717"/>
+		<borderitem edge="w"   item="4718"/>
+		<borderitem edge="cnw" item="4730"/>
+		<borderitem edge="cne" item="4731"/>
+		<borderitem edge="csw" item="4732"/>
+		<borderitem edge="cse" item="4733"/>
+		<borderitem edge="dnw" item="4734"/>
+		<borderitem edge="dne" item="4724"/>
+		<borderitem edge="dsw" item="4725"/>
+		<borderitem edge="dse" item="4715"/>
+	</border>
+	
+	<border id="7"> -- Cave border --
+		<borderitem edge="n"   item="4752"/>
+		<borderitem edge="e"   item="4775"/>
+		<borderitem edge="s"   item="4776"/>
+		<borderitem edge="w"   item="4788"/>
+		<borderitem edge="cnw" item="4789"/>
+		<borderitem edge="cne" item="4790"/>
+		<borderitem edge="csw" item="4791"/>
+		<borderitem edge="cse" item="4759"/>
+		<borderitem edge="dnw" item="4793"/>
+		<borderitem edge="dne" item="4761"/>
+		<borderitem edge="dsw" item="4795"/>
+		<borderitem edge="dse" item="4796"/>
+	</border>
+	
+	<border id="8" group="1"> -- Lawn border --
+		<borderitem edge="n"   item="4773"/>
+		<borderitem edge="e"   item="4752"/>
+		<borderitem edge="s"   item="4775"/>
+		<borderitem edge="w"   item="4776"/>
+		<borderitem edge="cnw" item="4766"/>
+		<borderitem edge="cne" item="4778"/>
+		<borderitem edge="csw" item="4768"/>
+		<borderitem edge="cse" item="4769"/>
+		<borderitem edge="dnw" item="4759"/>
+		<borderitem edge="dne" item="4782"/>
+		<borderitem edge="dsw" item="4761"/>
+		<borderitem edge="dse" item="4773"/>
+	</border>
+	
+	<border id="9" group="1"> -- Jungle grass border --
+		<borderitem edge="n"   item="1061"/>
+		<borderitem edge="e"   item="1303"/>
+		<borderitem edge="s"   item="1305"/>
+		<borderitem edge="w"   item="1059"/>
+		<borderitem edge="cnw" item="1789"/>
+		<borderitem edge="cne" item="1301"/>
+		<borderitem edge="csw" item="1055"/>
+		<borderitem edge="cse" item="1054"/>
+		<borderitem edge="dnw" item="1797"/>
+		<borderitem edge="dne" item="1064"/>
+		<borderitem edge="dsw" item="1795"/>
+		<borderitem edge="dse" item="1062"/>
+	</border>
+	
+	<border id="10" group="1"> -- Mountain edge border --
+		<borderitem edge="n"   item="4445"/>
+		<borderitem edge="e"   item="4446"/>
+		<borderitem edge="s"   item="4447"/>
+		<borderitem edge="w"   item="4448"/>
+		<borderitem edge="cnw" item="4449"/>
+		<borderitem edge="cne" item="4450"/>
+		<borderitem edge="cse" item="4451"/>
+		<borderitem edge="csw" item="4452"/>
+		<borderitem edge="dnw" item="4453"/>
+		<borderitem edge="dne" item="4454"/>
+		<borderitem edge="dse" item="4455"/>
+		<borderitem edge="dsw" item="4456"/>
+	</border>
+	
+	<border id="11" group="1"> -- Rock border --
+		<borderitem edge="n"   item="4543"/>
+		<borderitem edge="e"   item="4533"/>
+		<borderitem edge="s"   item="4534"/>
+		<borderitem edge="w"   item="4546"/>
+		<borderitem edge="cnw" item="4536"/>
+		<borderitem edge="cne" item="4548"/>
+		<borderitem edge="csw" item="4538"/>
+		<borderitem edge="cse" item="4517"/>
+		<borderitem edge="dnw" item="4540"/>
+		<borderitem edge="dne" item="4541"/>
+		<borderitem edge="dsw" item="4531"/>
+		<borderitem edge="dse" item="4554"/>
+	</border>
+	
+	<border id="12" group="1"> -- Gravel border --
+		<borderitem edge="n"   item="4541"/>
+		<borderitem edge="e"   item="4586"/>
+		<borderitem edge="s"   item="4587"/>
+		<borderitem edge="w"   item="4555"/>
+		<borderitem edge="cnw" item="4567"/>
+		<borderitem edge="cne" item="4590"/>
+		<borderitem edge="csw" item="4591"/>
+		<borderitem edge="cse" item="4592"/>
+		<borderitem edge="dnw" item="4593"/>
+		<borderitem edge="dne" item="4594"/>
+		<borderitem edge="dsw" item="4595"/>
+		<borderitem edge="dse" item="4596"/>
+	</border>
+	
+	<border id="13" group="1"> -- Dirt border --
+		<borderitem edge="n"   item="4656"/>
+		<borderitem edge="e"   item="4657"/>
+		<borderitem edge="s"   item="4658"/>
+		<borderitem edge="w"   item="4648"/>
+		<borderitem edge="cnw" item="4649"/>
+		<borderitem edge="cne" item="4661"/>
+		<borderitem edge="csw" item="4662"/>
+		<borderitem edge="cse" item="4663"/>
+		<borderitem edge="dnw" item="4664"/>
+		<borderitem edge="dne" item="4665"/>
+		<borderitem edge="dsw" item="4599"/>
+		<borderitem edge="dse" item="4656"/>
+	</border>
+	
+	<border id="14" group="1"> -- Light dirt border --
+		<borderitem edge="n"   item="4668"/>
+		<borderitem edge="e"   item="4658"/>
+		<borderitem edge="s"   item="4670"/>
+		<borderitem edge="w"   item="4671"/>
+		<borderitem edge="cnw" item="4661"/>
+		<borderitem edge="cne" item="4662"/>
+		<borderitem edge="csw" item="4674"/>
+		<borderitem edge="cse" item="4675"/>
+		<borderitem edge="dnw" item="4676"/>
+		<borderitem edge="dne" item="4677"/>
+		<borderitem edge="dsw" item="4678"/>
+		<borderitem edge="dse" item="4668"/>
+	</border> 
+	
+	<border id="15" group="1"> -- Swamp border --
+		<borderitem edge="n"   item="4702"/>
+		<borderitem edge="e"   item="4670"/>
+		<borderitem edge="s"   item="4704"/>
+		<borderitem edge="w"   item="4694"/>
+		<borderitem edge="cnw" item="4684"/>
+		<borderitem edge="cne" item="4707"/>
+		<borderitem edge="csw" item="4686"/>
+		<borderitem edge="cse" item="4709"/>
+		<borderitem edge="dnw" item="4710"/>
+		<borderitem edge="dne" item="4700"/>
+		<borderitem edge="dsw" item="4701"/>
+		<borderitem edge="dse" item="4702"/>
+	</border>
+
+	<border id="16"> -- Desert sand border --
+		<borderitem edge="n"   item="4761"/>
+		<borderitem edge="e"   item="4753"/>
+		<borderitem edge="s"   item="4762"/>
+		<borderitem edge="w"   item="4752"/>
+		<borderitem edge="cnw" item="4765"/>
+		<borderitem edge="cne" item="4766"/>
+		<borderitem edge="csw" item="4756"/>
+		<borderitem edge="cse" item="4768"/>
+		<borderitem edge="dnw" item="4769"/>
+		<borderitem edge="dne" item="4759"/>
+		<borderitem edge="dsw" item="4760"/>
+		<borderitem edge="dse" item="4761"/>
+	</border>
+	
+	<border id="17"> -- Beach sand border --
+		<borderitem edge="n"   item="4738"/>
+		<borderitem edge="e"   item="4739"/>
+		<borderitem edge="s"   item="4740"/>
+		<borderitem edge="w"   item="4752"/>
+		<borderitem edge="cnw" item="4753"/>
+		<borderitem edge="cne" item="4732"/>
+		<borderitem edge="csw" item="4755"/>
+		<borderitem edge="cse" item="4756"/>
+		<borderitem edge="dnw" item="4757"/>
+		<borderitem edge="dne" item="4758"/>
+		<borderitem edge="dsw" item="4759"/>
+		<borderitem edge="dse" item="4760"/>
+	</border>
+	
+	<border id="18"> -- Lava border --
+		<borderitem edge="n"   item="4775"/>
+		<borderitem edge="e"   item="4798"/>
+		<borderitem edge="s"   item="4788"/>
+		<borderitem edge="w"   item="4800"/>
+		<borderitem edge="cnw" item="4801"/>
+		<borderitem edge="cne" item="4802"/>
+		<borderitem edge="csw" item="4803"/>
+		<borderitem edge="cse" item="4793"/>
+		<borderitem edge="dnw" item="4805"/>
+		<borderitem edge="dne" item="4795"/>
+		<borderitem edge="dsw" item="4807"/>
+		<borderitem edge="dse" item="4808"/>
+	</border>
+	
+	<border id="19" group="1"> -- Hard rock border --
+		<borderitem edge="n"   item="573"/>
+		<borderitem edge="e"   item="574"/>
+		<borderitem edge="s"   item="575"/>
+		<borderitem edge="w"   item="576"/>
+		<borderitem edge="cnw" item="577"/>
+		<borderitem edge="cne" item="578"/>
+		<borderitem edge="csw" item="579"/>
+		<borderitem edge="cse" item="580"/>
+		<borderitem edge="dnw" item="581"/>
+		<borderitem edge="dne" item="582"/>
+		<borderitem edge="dsw" item="583"/>
+		<borderitem edge="dse" item="584"/>
+	</border>
+	
+	<border id="20" group="1"> -- Stone border --
+		<borderitem edge="n"   item="4481"/>
+		<borderitem edge="e"   item="4504"/>
+		<borderitem edge="s"   item="4494"/>
+		<borderitem edge="w"   item="4495"/>
+		<borderitem edge="cnw" item="4507"/>
+		<borderitem edge="cne" item="4497"/>
+		<borderitem edge="csw" item="4498"/>
+		<borderitem edge="cse" item="4510"/>
+		<borderitem edge="dnw" item="4511"/>
+		<borderitem edge="dne" item="4501"/>
+		<borderitem edge="dsw" item="4502"/>
+		<borderitem edge="dse" item="4514"/>
+	</border>
+	
+	<border id="21"> -- Cave wall border --
+		<borderitem edge="n"   item="5631"/>
+		<borderitem edge="e"   item="5633"/>
+		<borderitem edge="s"   item="5633"/>
+		<borderitem edge="w"   item="5630"/>
+		<borderitem edge="cnw" item="5633"/>
+		<borderitem edge="cne" item="5633"/>
+		<borderitem edge="csw" item="5633"/>
+		<borderitem edge="cse" item="5631"/>
+		<borderitem edge="dnw" item="5645"/>
+		<borderitem edge="dne" item="5650"/>
+		<borderitem edge="dsw" item="5648"/>
+		<borderitem edge="dse" item="5648"/>
+	</border>
+	
+	<border id="22"> -- Stone cave wall border --
+		<borderitem edge="n"   item="5638"/>
+		<borderitem edge="e"   item="5640"/>
+		<borderitem edge="s"   item="5641"/>
+		<borderitem edge="w"   item="5638"/>
+		<borderitem edge="cnw" item="5644"/>
+		<borderitem edge="cne" item="5645"/>
+		<borderitem edge="csw" item="5642"/>
+		<borderitem edge="cse" item="5642"/>
+		<borderitem edge="dnw" item="5645"/>
+		<borderitem edge="dne" item="5650"/>
+		<borderitem edge="dsw" item="5653"/>
+		<borderitem edge="dse" item="5650"/>
+	</border>
+	
+	<border id="23"> -- Brick roof, vertical--
+		<borderitem edge="s" item="1411"/>
+		<borderitem edge="cse" item="1162"/>
+		<borderitem edge="csw" item="1410"/>
+		<borderitem edge="w" item="1405"/>
+		<borderitem edge="e" item="1157"/>
+	</border>
+	
+	<border id="24"> -- Brick roof, left--
+		<borderitem edge="s" item="1408"/>
+		<borderitem edge="cse" item="1162"/>
+		<borderitem edge="csw" item="1410"/>
+		<borderitem edge="w" item="1405"/>
+		<borderitem edge="e" item="1157"/>
+	</border>
+	
+	<border id="25"> -- Brick roof, right --
+		<borderitem edge="s" item="1409"/>
+		<borderitem edge="cse" item="1162"/>
+		<borderitem edge="csw" item="1410"/>
+		<borderitem edge="w" item="1405"/>
+		<borderitem edge="e" item="1157"/>
+	</border>
+	
+	<border id="26"> -- Brick roof, up --
+		<borderitem edge="e" item="1173"/>
+		<borderitem edge="cse" item="1992"/>
+		<borderitem edge="cne" item="1420"/>
+		<borderitem edge="n" item="1170"/>
+		<borderitem edge="s" item="1412"/>
+	</border>
+	
+	<border id="27"> -- Brick roof, horizontal --
+		<borderitem edge="e" item="1421"/>
+		<borderitem edge="cse" item="1992"/>
+		<borderitem edge="cne" item="1420"/>
+		<borderitem edge="n" item="1170"/>
+		<borderitem edge="s" item="1412"/>
+	</border>
+	
+	<border id="28"> -- Brick roof, down --
+		<borderitem edge="e" item="1419"/>
+		<borderitem edge="cse" item="1992"/>
+		<borderitem edge="cne" item="1420"/>
+		<borderitem edge="n" item="1170"/>
+		<borderitem edge="s" item="1412"/>
+	</border>
+	
+	<border id="29" type="optional"> -- Mormal mountain gravel border --
+		<borderitem edge="n"   item="4460"/>
+		<borderitem edge="e"   item="4446"/>
+		<borderitem edge="s"   item="4447"/>
+		<borderitem edge="w"   item="4461"/>
+		<borderitem edge="cnw" item="4453"/>
+		<borderitem edge="cne" item="4463"/>
+		<borderitem edge="csw" item="4451"/>
+		<borderitem edge="cse" item="4459"/>
+		<borderitem edge="dnw" item="4454"/>
+		<borderitem edge="dne" item="4456"/>
+		<borderitem edge="dsw" item="4455"/>
+		<borderitem edge="dse" item="4446"/>
+	</border>
+	
+	<border id="30"> -- Lava rock border --
+		<borderitem edge="n"   item="5828"/>
+		<borderitem edge="e"   item="5829"/>
+		<borderitem edge="s"   item="5830"/>
+		<borderitem edge="w"   item="5831"/>
+		<borderitem edge="cnw" item="5834"/>
+		<borderitem edge="cne" item="5835"/>
+		<borderitem edge="csw" item="5832"/>
+		<borderitem edge="cse" item="5833"/>
+		<borderitem edge="dnw" item="5836"/>
+		<borderitem edge="dne" item="5837"/>
+		<borderitem edge="dsw" item="5838"/>
+		<borderitem edge="dse" item="5839"/>
+	</border>
+	
+	<border id="31"> -- Flat brown bomboo roof border --
+		<borderitem edge="n"   item="1447"/>
+		<borderitem edge="w"   item="1205"/>
+		<borderitem edge="s"   item="1444"/>
+		<borderitem edge="e"   item="1204"/>
+		<borderitem edge="cnw" item="1203"/>
+		<borderitem edge="cne" item="1201"/>
+		<borderitem edge="csw" item="1200"/>
+		<borderitem edge="cse" item="1198"/>
+		<borderitem edge="dnw" item="2328"/>
+		<borderitem edge="dne" item="1208"/>
+		<borderitem edge="dsw" item="1626"/>
+		<borderitem edge="dse" item="1206"/>
+	</border>
+	
+	<border id="32"> -- Flat green bamboo roof border --
+		<borderitem edge="n"   item="6162"/>
+		<borderitem edge="w"   item="6165"/>
+		<borderitem edge="s"   item="6160"/>
+		<borderitem edge="e"   item="6165"/>
+		<borderitem edge="cnw" item="6164"/>
+		<borderitem edge="cne" item="6162"/>
+		<borderitem edge="csw" item="6160"/>
+		<borderitem edge="cse" item="6157"/>
+		<borderitem edge="dnw" item="6170"/>
+		<borderitem edge="dne" item="6168"/>
+		<borderitem edge="dsw" item="6168"/>
+		<borderitem edge="dse" item="6167"/>
+	</border>
+		
+	<border id="33"> -- SnowY sea border (NOT SNOW BORDER TO SEA, JUST A SNOWY SEA BORDER (Confusing yes... ) --
+		<borderitem edge="n"   item="6627"/>
+		<borderitem edge="e"   item="6628"/>
+		<borderitem edge="s"   item="6629"/>
+		<borderitem edge="w"   item="6630"/>
+		<borderitem edge="cnw" item="6635"/>
+		<borderitem edge="cne" item="6636"/>
+		<borderitem edge="csw" item="6638"/>
+		<borderitem edge="cse" item="6637"/>
+		<borderitem edge="dnw" item="6634"/>
+		<borderitem edge="dne" item="6633"/>
+		<borderitem edge="dsw" item="6632"/>
+		<borderitem edge="dse" item="6631"/>
+	</border>
+	
+	<border id="34"> -- Wooden roof, up --
+		<borderitem edge="e" item="1428"/>
+		<borderitem edge="cse" item="1427"/>
+		<borderitem edge="cne" item="1431"/>
+		<borderitem edge="n" item="1181"/>
+		<borderitem edge="s" item="1422"/>
+	</border>
+	
+	<border id="35"> -- Wooden roof, horizontal --
+		<borderitem edge="e" item="1184"/>
+		<borderitem edge="cse" item="1427"/>
+		<borderitem edge="cne" item="1431"/>
+		<borderitem edge="n" item="1181"/>
+		<borderitem edge="s" item="1422"/>
+	</border>
+	
+	<border id="36"> -- wooden roof, down --
+		<borderitem edge="e" item="2013"/>
+		<borderitem edge="cse" item="1427"/>
+		<borderitem edge="cne" item="1431"/>
+		<borderitem edge="n" item="1181"/>
+		<borderitem edge="s" item="1422"/>
+	</border>
+	
+	<border id="37"> -- Wooden roof, left --
+		<borderitem edge="s" item="1195"/>
+		<borderitem edge="cse" item="1192"/>
+		<borderitem edge="csw" item="1441"/>
+		<borderitem edge="w" item="1436"/>
+		<borderitem edge="e" item="1432"/>
+	</border>
+	
+	<border id="38"> -- Wooden roof, vertical --
+		<borderitem edge="s" item="1194"/>
+		<borderitem edge="cse" item="1192"/>
+		<borderitem edge="csw" item="1441"/>
+		<borderitem edge="w" item="1436"/>
+		<borderitem edge="e" item="1432"/>
+	</border>
+	
+	<border id="39"> -- Wooden roof, right --
+		<borderitem edge="s" item="1438"/>
+		<borderitem edge="cse" item="1192"/>
+		<borderitem edge="csw" item="1441"/>
+		<borderitem edge="w" item="1436"/>
+		<borderitem edge="e" item="1432"/>
+	</border>
+	
+	<border id="40"> -- Dark wooden floor border --
+		<borderitem edge="n"   item="492"/>
+		<borderitem edge="w"   item="494"/>
+		<borderitem edge="s"   item="491"/>
+		<borderitem edge="e"   item="622"/>
+		<borderitem edge="cnw" item="490"/>
+		<borderitem edge="cne" item="489"/>
+		<borderitem edge="csw" item="488"/>
+		<borderitem edge="cse" item="612"/>
+		<borderitem edge="dnw" item="495"/>
+		<borderitem edge="dne" item="496"/>
+		<borderitem edge="dsw" item="497"/>
+		<borderitem edge="dse" item="498"/>
+	</border>
+	
+	<border id="41" type="optional"> -- Wooden floor border --
+		<borderitem edge="n"   item="445"/>
+		<borderitem edge="w"   item="447"/>
+		<borderitem edge="s"   item="439"/>
+		<borderitem edge="e"   item="446"/>
+		<borderitem edge="cnw" item="449"/>
+		<borderitem edge="cne" item="456"/>
+		<borderitem edge="csw" item="448"/>
+		<borderitem edge="cse" item="447"/>
+		<borderitem edge="dnw" item="445"/>
+		<borderitem edge="dne" item="446"/>
+		<borderitem edge="dsw" item="444"/>
+		<borderitem edge="dse" item="443"/>
+	</border>
+	
+	<border id="42"> -- Melting ground border --
+		<borderitem edge="n"   item="5816"/>
+		<borderitem edge="w"   item="5819"/>
+		<borderitem edge="s"   item="5818"/>
+		<borderitem edge="e"   item="5817"/>
+		<borderitem edge="cnw" item="5822"/>
+		<borderitem edge="cne" item="5823"/>
+		<borderitem edge="csw" item="5821"/>
+		<borderitem edge="cse" item="5820"/>
+		<borderitem edge="dnw" item="5827"/>
+		<borderitem edge="dne" item="5826"/>
+		<borderitem edge="dsw" item="5825"/>
+		<borderitem edge="dse" item="5824"/>
+	</border>
+	
+	<border id="43"> -- Ice border--
+		<borderitem edge="n"   item="6695"/>
+		<borderitem edge="w"   item="6698"/>
+		<borderitem edge="s"   item="6697"/>
+		<borderitem edge="e"   item="6696"/>
+		<borderitem edge="cnw" item="6699"/>
+		<borderitem edge="cne" item="6700"/>
+		<borderitem edge="csw" item="6701"/>
+		<borderitem edge="cse" item="6702"/>
+		<borderitem edge="dnw" item="6703"/>
+		<borderitem edge="dne" item="6704"/>
+		<borderitem edge="dsw" item="6705"/>
+		<borderitem edge="dse" item="6706"/>
+	</border>
+	
+	<border id="44"> -- Frozen mud slim border--
+		<borderitem edge="n"   item="7067"/>
+		<borderitem edge="w"   item="7070"/>
+		<borderitem edge="s"   item="7069"/>
+		<borderitem edge="e"   item="7068"/>
+		<borderitem edge="cnw" item="7071"/>
+		<borderitem edge="cne" item="7072"/>
+		<borderitem edge="csw" item="7073"/>
+		<borderitem edge="cse" item="7074"/>
+		<borderitem edge="dnw" item="7075"/>
+		<borderitem edge="dne" item="7076"/>
+		<borderitem edge="dsw" item="7077"/>
+		<borderitem edge="dse" item="7078"/>
+	</border>
+	
+	<border id="45"> -- Wooden raft border--
+		<borderitem edge="n"   item="7205"/>
+		<borderitem edge="w"   item="7207"/>
+		<borderitem edge="s"   item="7204"/>
+		<borderitem edge="e"   item="7202"/>
+		<borderitem edge="cnw" item="7208"/>
+		<borderitem edge="cne" item="7203"/>
+		<borderitem edge="csw" item="7206"/>
+		<borderitem edge="cse" item="7201"/>
+		<borderitem edge="dnw" item="7212"/>
+		<borderitem edge="dne" item="7210"/>
+		<borderitem edge="dsw" item="7211"/>
+		<borderitem edge="dse" item="7209"/>
+	</border>
+	
+	<border id="46"> -- Frozen mud thick border--
+		<borderitem edge="n"   item="7079"/>
+		<borderitem edge="w"   item="7082"/>
+		<borderitem edge="s"   item="7081"/>
+		<borderitem edge="e"   item="7080"/>
+		<borderitem edge="cnw" item="7083"/>
+		<borderitem edge="cne" item="7084"/>
+		<borderitem edge="csw" item="7085"/>
+		<borderitem edge="cse" item="7086"/>
+		<borderitem edge="dnw" item="7087"/>
+		<borderitem edge="dne" item="7088"/>
+		<borderitem edge="dsw" item="7089"/>
+		<borderitem edge="dse" item="7090"/>
+	</border>
+		
+	<border id="47"> -- Frozen mud sea border --
+		<borderitem edge="n"   item="6639"/>
+		<borderitem edge="e"   item="6640"/>
+		<borderitem edge="s"   item="6641"/>
+		<borderitem edge="w"   item="6642"/>
+		<borderitem edge="cnw" item="6647"/>
+		<borderitem edge="cne" item="6648"/>
+		<borderitem edge="csw" item="6649"/>
+		<borderitem edge="cse" item="6650"/>
+		<borderitem edge="dnw" item="6643"/>
+		<borderitem edge="dne" item="6644"/>
+		<borderitem edge="dsw" item="6645"/>
+		<borderitem edge="dse" item="6646"/>
+	</border>
+	
+	<border id="48"> -- Snow sea border --
+		<borderitem edge="n"   item="6675"/>
+		<borderitem edge="e"   item="4727"/>
+		<borderitem edge="s"   item="4717"/>
+		<borderitem edge="w"   item="6676"/>
+		<borderitem edge="cnw" item="6682"/>
+		<borderitem edge="cne" item="6681"/>
+		<borderitem edge="csw" item="6680"/>
+		<borderitem edge="cse" item="4733"/>
+		<borderitem edge="dnw" item="6678"/>
+		<borderitem edge="dne" item="6679"/>
+		<borderitem edge="dsw" item="6677"/>
+		<borderitem edge="dse" item="4715"/>
+	</border>
+	
+	<border id="50"> -- Invisible border --
+	<!--
+		<borderitem edge="n"   item="4531"/>
+		<borderitem edge="e"   item="4510"/>
+		<borderitem edge="s"   item="4533"/>
+		<borderitem edge="w"   item="4534"/>
+		<borderitem edge="cnw" item="4524"/>
+		<borderitem edge="cne" item="4536"/>
+		<borderitem edge="csw" item="4504"/>
+		<borderitem edge="cse" item="4538"/>
+	-->
+		<borderitem edge="n"   item="80"/>
+		<borderitem edge="e"   item="81"/>
+		<borderitem edge="s"   item="82"/>
+		<borderitem edge="w"   item="83"/>
+		<borderitem edge="cnw" item="84"/>
+		<borderitem edge="cne" item="85"/>
+		<borderitem edge="csw" item="86"/>
+		<borderitem edge="cse" item="87"/>
+	</border>
+	
+	<border id="51"> -- Partial mountain gravel border --
+		<borderitem edge="e"   item="4446"/>
+		<borderitem edge="s"   item="4447"/>
+		<borderitem edge="cse" item="4459"/>
+		<borderitem edge="dse" item="4446"/>
+	</border>
+	
+	<border id="52" type="optional"> -- snowy mountain gravel border --
+		<borderitem edge="n"   item="6720"/>
+		<borderitem edge="e"   item="6762"/>
+		<borderitem edge="s"   item="6761"/>
+		<borderitem edge="w"   item="6719"/>
+		<borderitem edge="cnw" item="6723"/>
+		<borderitem edge="cne" item="6722"/>
+		<borderitem edge="csw" item="6721"/>
+		<borderitem edge="cse" item="6768"/>
+		<borderitem edge="dnw" item="6724"/>
+		<borderitem edge="dne" item="6726"/>
+		<borderitem edge="dsw" item="6725"/>
+		<borderitem edge="dse" item="6727"/>
+	</border>
+	
+	<border id="53"> -- "lofty" (Thanks MMB :P) snow border--
+		<borderitem edge="n"   item="6939"/>
+		<borderitem edge="w"   item="6940"/>
+		<borderitem edge="s"   item="6941"/>
+		<borderitem edge="e"   item="6942"/>
+		<borderitem edge="cnw" item="6946"/>
+		<borderitem edge="cne" item="6944"/>
+		<borderitem edge="csw" item="6945"/>
+		<borderitem edge="cse" item="6943"/>
+		<borderitem edge="dnw" item="6949"/>
+		<borderitem edge="dne" item="6950"/>
+		<borderitem edge="dsw" item="6948"/>
+		<borderitem edge="dse" item="6947"/>
+	</border>
+	
+	<border id="54"> -- Partial snowy mountain gravel border --
+		<borderitem edge="e"   item="6762"/>
+		<borderitem edge="s"   item="6761"/>
+		<borderitem edge="cse" item="6768"/>
+		<borderitem edge="dne" item="6726"/>
+		<borderitem edge="dsw" item="6725"/>
+		<borderitem edge="dse" item="6727"/>
+	</border>
+	
+	<border id="55"> -- Inner icy mountain border--
+		<borderitem edge="s"   item="6729"/>
+		<borderitem edge="e"   item="6728"/>
+		<borderitem edge="cse" item="6730"/>
+		<borderitem edge="dse" item="6732"/>
+	</border>
+	
+	<border id="56"> -- Fur roof border --
+		<borderitem edge="n"      item="6814"/>
+		<borderitem edge="e"      item="6816"/>
+		<borderitem edge="s"      item="6811"/>
+		<borderitem edge="w"      item="6817"/>
+		<borderitem edge="cnw"    item="6815"/>
+		<borderitem edge="cne"    item="6813"/>
+		<borderitem edge="cse"    item="6810"/>
+		<borderitem edge="csw"    item="6812"/>
+		<borderitem edge="dnw"    item="6821"/>
+		<borderitem edge="dne"    item="6820"/>
+		<borderitem edge="dse"    item="6818"/>
+		<borderitem edge="dsw"    item="6819"/>
+	</border>
+	
+	<border id="57" group="1"> -- Dark swamp border --
+		<borderitem edge="n"   item="4714"/>
+		<borderitem edge="e"   item="4715"/>
+		<borderitem edge="s"   item="4694"/>
+		<borderitem edge="w"   item="4717"/>
+		<borderitem edge="cnw" item="4718"/>
+		<borderitem edge="cne" item="4719"/>
+		<borderitem edge="csw" item="4709"/>
+		<borderitem edge="cse" item="4710"/>
+		<borderitem edge="dnw" item="4722"/>
+		<borderitem edge="dne" item="4701"/>
+		<borderitem edge="dsw" item="4724"/>
+		<borderitem edge="dse" item="4725"/>
+	</border>
+	
+	<border id="58"> -- Mountain edge border (old) --	
+		<borderitem edge="n"   item="1345"/>
+		<borderitem edge="w"   item="1103"/>
+		<borderitem edge="e"   item="1101"/>
+		<borderitem edge="s"   item="3530"/>
+		<borderitem edge="cnw" item="1104"/>
+		<borderitem edge="cne" item="2624"/>
+		<borderitem edge="cse" item="1106"/>
+		<borderitem edge="csw" item="1352"/>
+		<borderitem edge="dnw" item="1108"/>
+		<borderitem edge="dne" item="1354"/>
+		<borderitem edge="dse" item="1110"/>
+		<borderitem edge="dsw" item="1111"/>
+	</border>
+	
+	<border id="59"> -- Earth mountain border --
+		<borderitem edge="n"   item="1743"/>
+		<borderitem edge="e"   item="4747"/>
+		<borderitem edge="s"   item="4748"/>
+		<borderitem edge="w"   item="1271"/>
+		<borderitem edge="cse" item="185"/>
+		<borderitem edge="dnw" item="4429"/>
+		<borderitem edge="dne" item="4431"/>
+		<borderitem edge="dsw" item="4430"/>
+		<borderitem edge="dse" item="4432"/>
+	</border>
+	
+	<border id="60"> -- Grotto mountain border --
+		<borderitem edge="n"   item="13599"/>
+		<borderitem edge="e"   item="12073"/>
+		<borderitem edge="s"   item="10203"/>
+		<borderitem edge="w"   item="11116"/>
+		<borderitem edge="cnw" item="13603"/>
+		<borderitem edge="cne" item="13602"/>
+		<borderitem edge="csw" item="13601"/>
+		<borderitem edge="cse" item="12080"/>
+		<borderitem edge="dnw" item="13605"/>
+		<borderitem edge="dne" item="12083"/>
+		<borderitem edge="dsw" item="13606"/>
+		<borderitem edge="dse" item="13608"/>
+	</border>
+	
+	<border id="61"> -- Basalt mountain border --
+		<borderitem edge="n"   item="3610"/>
+		<borderitem edge="e"   item="13366"/>
+		<borderitem edge="s"   item="13373"/>
+		<borderitem edge="w"   item="7766"/>
+		<borderitem edge="cnw" item="7313"/>
+		<borderitem edge="cne" item="6351"/>
+		<borderitem edge="csw" item="7287"/>
+		<borderitem edge="cse" item="13382"/>
+		<borderitem edge="dnw" item="13405"/>
+		<borderitem edge="dne" item="13406"/>
+		<borderitem edge="dsw" item="13883"/>
+		<borderitem edge="dse" item="15345"/>
+	</border>
+	
+	<border id="62"> -- Mossy mountain border --
+		<borderitem edge="n"   item="15267"/>
+		<borderitem edge="e"   item="12065"/>
+		<borderitem edge="s"   item="13599"/>
+		<borderitem edge="w"   item="13625"/>
+		<borderitem edge="cnw" item="13631"/>
+		<borderitem edge="cne" item="15103"/>
+		<borderitem edge="csw" item="12368"/>
+		<borderitem edge="cse" item="15076"/>
+		<borderitem edge="dnw" item="15104"/>
+		<borderitem edge="dne" item="13627"/>
+		<borderitem edge="dsw" item="11814"/>
+		<borderitem edge="dse" item="15078"/>
+	</border>
+	
+	<border id="63"> -- Mossy wall mountain border --
+		<borderitem edge="n"   item="15454"/>
+		<borderitem edge="w"   item="14044"/>
+		<borderitem edge="s"   item="15456"/>
+		<borderitem edge="e"   item="15457"/>
+		<borderitem edge="cnw" item="15465"/>
+		<borderitem edge="cne" item="2569"/>
+		<borderitem edge="csw" item="15463"/>
+		<borderitem edge="cse" item="15462"/>
+		<borderitem edge="dnw" item="15458"/>
+		<borderitem edge="dne" item="15459"/>
+		<borderitem edge="dsw" item="3469"/>
+		<borderitem edge="dse" item="14049"/>
+	</border>
+	
+	<border id="64"> -- Basalt crystal mountain border --
+		<borderitem edge="n"   item="15844"/>
+		<borderitem edge="e"   item="18352"/>
+		<borderitem edge="s"   item="14452"/>
+		<borderitem edge="w"   item="15845"/>
+		<borderitem edge="cnw" item="15846"/>
+		<borderitem edge="cne" item="18371"/>
+		<borderitem edge="csw" item="18372"/>
+		<borderitem edge="cse" item="18366"/>
+		<borderitem edge="dnw" item="18354"/>
+		<borderitem edge="dne" item="18354"/>
+		<borderitem edge="dsw" item="18354"/>
+		<borderitem edge="dse" item="15857"/>
+	</border>
+	
+	<border id="65"> -- Coral stone mountain border --
+		<borderitem edge="n"   item="21510"/>
+		<borderitem edge="e"   item="21509"/>
+		<borderitem edge="s"   item="21511"/>
+		<borderitem edge="w"   item="19192"/>
+		<borderitem edge="cnw" item="19198"/>
+		<borderitem edge="cne" item="21513"/>
+		<borderitem edge="csw" item="19196"/>
+		<borderitem edge="cse" item="1123"/>
+		<borderitem edge="dnw" item="21516"/>
+		<borderitem edge="dne" item="1126"/>
+		<borderitem edge="dsw" item="1125"/>
+		<borderitem edge="dse" item="168"/>
+	</border>
+	
+	<border id="66"> -- Muddy mountain border --
+		<borderitem edge="n"   item="15295"/>
+		<borderitem edge="e"   item="12725"/>
+		<borderitem edge="s"   item="14410"/>
+		<borderitem edge="w"   item="16638"/>
+		<borderitem edge="cse" item="16645"/>
+		<borderitem edge="dnw" item="16646"/>
+		<borderitem edge="dne" item="16648"/>
+		<borderitem edge="dsw" item="15302"/>
+		<borderitem edge="dse" item="16649"/>
+	</border>
+	
+	<border id="67"> -- Clay mountain border --
+		<borderitem edge="n"   item="16669"/>
+		<borderitem edge="e"   item="14428"/>
+		<borderitem edge="s"   item="14430"/>
+		<borderitem edge="w"   item="16667"/>
+		<borderitem edge="cse" item="12934"/>
+		<borderitem edge="dnw" item="12935"/>
+		<borderitem edge="dne" item="12937"/>
+		<borderitem edge="dsw" item="12936"/>
+		<borderitem edge="dse" item="14438"/>
+	</border>
+	
+	<border id="68"> -- Sandstone mountain border --
+		<borderitem edge="n"   item="18632"/>
+		<borderitem edge="e"   item="13699"/>
+		<borderitem edge="s"   item="18633"/>
+		<borderitem edge="w"   item="18630"/>
+		<borderitem edge="cse" item="16357"/>
+		<borderitem edge="dnw" item="16358"/>
+		<borderitem edge="dne" item="16360"/>
+		<borderitem edge="dsw" item="18639"/>
+		<borderitem edge="dse" item="11520"/>
+	</border>
+	
+	<border id="69"> -- Leaves border --
+		<borderitem edge="n"   item="16261"/>
+		<borderitem edge="e"   item="18527"/>
+		<borderitem edge="s"   item="16257"/>
+		<borderitem edge="w"   item="18528"/>
+		<borderitem edge="cnw" item="18526"/>
+		<borderitem edge="cne" item="8200"/>
+		<borderitem edge="cse" item="18521"/>
+		<borderitem edge="csw" item="18523"/>
+		<borderitem edge="dnw" item="10068"/>
+		<borderitem edge="dne" item="18531"/>
+		<borderitem edge="dse" item="18529"/>
+		<borderitem edge="dsw" item="18530"/>
+	</border>
+	
+	<border id="70"> -- Teal leaves border --
+		<borderitem edge="n"   item="18570"/>
+		<borderitem edge="e"   item="18572"/>
+		<borderitem edge="s"   item="16287"/>
+		<borderitem edge="w"   item="16293"/>
+		<borderitem edge="cnw" item="16291"/>
+		<borderitem edge="cne" item="16289"/>
+		<borderitem edge="cse" item="16286"/>
+		<borderitem edge="csw" item="16288"/>
+		<borderitem edge="dnw" item="16297"/>
+		<borderitem edge="dne" item="18576"/>
+		<borderitem edge="dse" item="16294"/>
+		<borderitem edge="dsw" item="18575"/>
+	</border>
+	
+	<border id="71"> -- Ice border --
+		<borderitem edge="n"   item="7107"/>
+		<borderitem edge="w"   item="7112"/>
+		<borderitem edge="e"   item="6728"/>
+		<borderitem edge="s"   item="6729"/>
+		<borderitem edge="cnw" item="7113"/>
+		<borderitem edge="cne" item="7114"/>
+		<borderitem edge="csw" item="7115"/>
+		<borderitem edge="cse" item="6730"/>
+		<borderitem edge="dse" item="6734"/>
+		<borderitem edge="dnw" item="7117"/>
+	</border>
+	
+	<border id="72"> -- Ice wall border --
+		<borderitem edge="s"   item="6731"/>
+		<borderitem edge="e"   item="6733"/>
+		<borderitem edge="dse" item="6732"/>
+		<borderitem edge="cse" item="6730"/>
+	</border>
+	
+	<border id="73"> -- Crystal borders --
+		<borderitem edge="n"   item="10097"/>
+		<borderitem edge="e"   item="14870"/>
+		<borderitem edge="s"   item="4428"/>
+		<borderitem edge="w"   item="14910"/>
+		<borderitem edge="cnw" item="13435"/>
+		<borderitem edge="cne" item="14908"/>
+		<borderitem edge="csw" item="14912"/>
+		<borderitem edge="cse" item="13391"/>
+		<borderitem edge="dnw" item="13433"/>
+		<borderitem edge="dse" item="13388"/>
+	</border>
+	
+	<border id="74"> -- Crystal wall borders --
+		<borderitem edge="s"   item="4428"/>
+		<borderitem edge="e"   item="14870"/>
+		<borderitem edge="cse" item="13391"/>
+		<borderitem edge="dse" item="13388"/>
+	</border>
+		
+	<border id="120" group="1"> -- thick grass border --
+		<borderitem edge="n"   item="304"/>
+		<borderitem edge="e"   item="618"/>
+		<borderitem edge="s"   item="413"/>
+		<borderitem edge="w"   item="307"/>
+		<borderitem edge="cnw" item="308"/>
+		<borderitem edge="cne" item="309"/>
+		<borderitem edge="csw" item="310"/>
+		<borderitem edge="cse" item="311"/>
+		<borderitem edge="dnw" item="312"/>
+		<borderitem edge="dne" item="313"/>
+		<borderitem edge="dsw" item="314"/>
+		<borderitem edge="dse" item="315"/>
+	</border>
+	
+	<border id="121"> -- thick cave border --
+		<borderitem edge="n"   item="305"/>
+		<borderitem edge="e"   item="757"/>
+		<borderitem edge="s"   item="756"/>
+		<borderitem edge="w"   item="317"/>
+		<borderitem edge="cnw" item="318"/>
+		<borderitem edge="cne" item="319"/>
+		<borderitem edge="csw" item="320"/>
+		<borderitem edge="cse" item="758"/>
+		<borderitem edge="dnw" item="322"/>
+		<borderitem edge="dne" item="323"/>
+		<borderitem edge="dsw" item="759"/>
+		<borderitem edge="dse" item="760"/>
+	</border>
+	
+	<border id="122"> -- icy cave wall border --
+		<borderitem edge="n"   item="6823"/>
+		<borderitem edge="e"   item="6824"/>
+		<borderitem edge="s"   item="6825"/>
+		<borderitem edge="w"   item="6822"/>
+		<borderitem edge="cnw" item="6828"/>
+		<borderitem edge="cne" item="6829"/>
+		<borderitem edge="csw" item="6827"/>
+		<borderitem edge="cse" item="6826"/>
+		<borderitem edge="dnw" item="6830"/>
+		<borderitem edge="dne" item="6831"/>
+		<borderitem edge="dsw" item="6833"/>
+		<borderitem edge="dse" item="6832"/>
+	</border>
+	
+	<border id="123"> -- icy cave wall border --
+		<borderitem edge="e"   item="6213"/>
+		<borderitem edge="w"   item="6213"/>
+	</border>
+	
+	<border id="124"> -- icy cave wall border --
+		<borderitem edge="n"   item="6209"/>
+		<borderitem edge="s"   item="6209"/>
+	</border>
+	
+	<border id="125"> -- dirt mountain ground border --
+		<borderitem edge="n"   item="7630"/>
+		<borderitem edge="e"   item="282"/>
+		<borderitem edge="s"   item="7632"/>
+		<borderitem edge="w"   item="7631"/>
+		<borderitem edge="cnw" item="7636"/>
+		<borderitem edge="cne" item="7637"/>
+		<borderitem edge="csw" item="7634"/>
+		<borderitem edge="cse" item="7635"/>
+		<borderitem edge="dnw" item="287"/>
+		<borderitem edge="dne" item="7639"/>
+		<borderitem edge="dsw" item="290"/>
+		<borderitem edge="dse" item="289"/>
+	</border>
+	
+	<border id="126"> -- ugly cobblestone border --
+		<borderitem edge="n"   item="7617"/>
+		<borderitem edge="e"   item="7619"/>
+		<borderitem edge="s"   item="7620"/>
+		<borderitem edge="w"   item="266"/>
+		<borderitem edge="cnw" item="274"/>
+		<borderitem edge="cne" item="275"/>
+		<borderitem edge="csw" item="273"/>
+		<borderitem edge="cse" item="276"/>
+		<borderitem edge="dnw" item="272"/>
+		<borderitem edge="dne" item="271"/>
+		<borderitem edge="dsw" item="269"/>
+		<borderitem edge="dse" item="7622"/>
+	</border>
+	
+	<border id="127"> -- dark cobblestone border --
+		<borderitem edge="n"   item="7605"/>
+		<borderitem edge="e"   item="7607"/>
+		<borderitem edge="s"   item="7608"/>
+		<borderitem edge="w"   item="254"/>
+		<borderitem edge="cnw" item="7615"/>
+		<borderitem edge="cne" item="7616"/>
+		<borderitem edge="csw" item="7613"/>
+		<borderitem edge="cse" item="7614"/>
+		<borderitem edge="dnw" item="259"/>
+		<borderitem edge="dne" item="7612"/>
+		<borderitem edge="dsw" item="7609"/>
+		<borderitem edge="dse" item="7610"/>
+	</border>
+	
+	<border id="128"> -- dried grass border --
+		<borderitem edge="n"   item="1239"/>
+		<borderitem edge="e"   item="1005"/>
+		<borderitem edge="s"   item="1004"/>
+		<borderitem edge="w"   item="995"/>
+		<borderitem edge="cnw" item="996"/>
+		<borderitem edge="cne" item="997"/>
+		<borderitem edge="csw" item="998"/>
+		<borderitem edge="cse" item="2371"/>
+		<borderitem edge="dnw" item="1245"/>
+		<borderitem edge="dne" item="1001"/>
+		<borderitem edge="dsw" item="1002"/>
+		<borderitem edge="dse" item="1003"/>
+	</border>
+	
+	<border id="129"> -- thick sand border --
+		<borderitem edge="n"   item="979"/>
+		<borderitem edge="e"   item="983"/>
+		<borderitem edge="s"   item="1644"/>
+		<borderitem edge="w"   item="1226"/>
+		<borderitem edge="cnw" item="1229"/>
+		<borderitem edge="cne" item="985"/>
+		<borderitem edge="csw" item="986"/>
+		<borderitem edge="cse" item="987"/>
+		<borderitem edge="dnw" item="988"/>
+		<borderitem edge="dne" item="989"/>
+		<borderitem edge="dsw" item="1235"/>
+		<borderitem edge="dse" item="991"/>
+	</border>
+	
+	<border id="130" type="optional"> -- normal dirt mountain gravel --
+		<borderitem edge="n"   item="1743"/>
+		<borderitem edge="e"   item="4747"/>
+		<borderitem edge="s"   item="4748"/>
+		<borderitem edge="w"   item="1271"/>
+		<borderitem edge="cnw" item="2482"/>
+		<borderitem edge="cne" item="1034"/>
+		<borderitem edge="csw" item="1748"/>
+		<borderitem edge="cse" item="185"/>
+		<borderitem edge="dnw" item="4429"/>
+		<borderitem edge="dne" item="1034"/>
+		<borderitem edge="dsw" item="1748"/>
+		<borderitem edge="dse" item="4432"/>
+	</border>
+	
+	<border id="131"> -- dirt mountain inner border --
+		<borderitem edge="e"   item="1753"/>
+		<borderitem edge="s"   item="1038"/>
+		<borderitem edge="dne" item="1753"/>
+		<borderitem edge="dsw" item="1038"/>
+		<borderitem edge="dse" item="1285"/>
+	</border>
+	
+	<border id="132"> -- thick sand border --
+		<borderitem edge="n"   item="1091"/>
+		<borderitem edge="e"   item="168"/>
+		<borderitem edge="s"   item="1093"/>
+		<borderitem edge="w"   item="1092"/>
+		<borderitem edge="cnw" item="1340"/>
+		<borderitem edge="cne" item="1096"/>
+		<borderitem edge="csw" item="1097"/>
+		<borderitem edge="cse" item="1098"/>
+		<borderitem edge="dnw" item="1339"/>
+		<borderitem edge="dne" item="1700"/>
+		<borderitem edge="dsw" item="1701"/>
+		<borderitem edge="dse" item="2410"/>
+	</border>
+	
+	<border id="133"> -- "lofty" (Thanks MMB :P) ice border--
+		<borderitem edge="n"   item="6870"/>
+		<borderitem edge="w"   item="6871"/>
+		<borderitem edge="s"   item="6872"/>
+		<borderitem edge="e"   item="6873"/>
+		<borderitem edge="cnw" item="6875"/>
+		<borderitem edge="cne" item="6876"/>
+		<borderitem edge="csw" item="6874"/>
+		<borderitem edge="cse" item="6877"/>
+		<borderitem edge="dnw" item="6879"/>
+		<borderitem edge="dne" item="6880"/>
+		<borderitem edge="dsw" item="6878"/>
+		<borderitem edge="dse" item="6881"/>
+	</border>
+	
+	<border id="134"> -- dark sand dirt border --
+		<borderitem edge="n"   item="9331"/>
+		<borderitem edge="e"   item="9333"/>
+		<borderitem edge="s"   item="8416"/>
+		<borderitem edge="w"   item="8418"/>
+		<borderitem edge="cnw" item="9338"/>
+		<borderitem edge="cne" item="8421"/>
+		<borderitem edge="csw" item="10253"/>
+		<borderitem edge="cse" item="9335"/>
+		<borderitem edge="dnw" item="9341"/>
+		<borderitem edge="dne" item="8426"/>
+		<borderitem edge="dsw" item="9340"/>
+		<borderitem edge="dse" item="8423"/>
+	</border>
+	
+	<border id="135"> -- lush grass border --
+		<borderitem edge="n"   item="11720"/>
+		<borderitem edge="e"   item="11721"/>
+		<borderitem edge="s"   item="10763"/>
+		<borderitem edge="w"   item="11722"/>
+		<borderitem edge="cnw" item="11729"/>
+		<borderitem edge="cne" item="11730"/>
+		<borderitem edge="csw" item="10772"/>
+		<borderitem edge="cse" item="10771"/>
+		<borderitem edge="dnw" item="11725"/>
+		<borderitem edge="dne" item="11726"/>
+		<borderitem edge="dsw" item="10768"/>
+		<borderitem edge="dse" item="10767"/>
+	</border>
+	
+	<border id="136"> -- mossy floor border --
+		<borderitem edge="n"   item="15049"/>
+		<borderitem edge="e"   item="15050"/>
+		<borderitem edge="s"   item="15048"/>
+		<borderitem edge="w"   item="15051"/>
+		<borderitem edge="cnw" item="15058"/>
+		<borderitem edge="cne" item="13588"/>
+		<borderitem edge="csw" item="15057"/>
+		<borderitem edge="cse" item="13585"/>
+		<borderitem edge="dnw" item="13583"/>
+		<borderitem edge="dne" item="13584"/>
+		<borderitem edge="dsw" item="13582"/>
+		<borderitem edge="dse" item="15052"/>
+	</border>
+	
+	<border id="137"> -- forest floor border --
+		<borderitem edge="n"   item="18796"/>
+		<borderitem edge="e"   item="18807"/>
+		<borderitem edge="s"   item="18806"/>
+		<borderitem edge="w"   item="18797"/>
+		<borderitem edge="cnw" item="18798"/>
+		<borderitem edge="cne" item="18799"/>
+		<borderitem edge="csw" item="12852"/>
+		<borderitem edge="cse" item="18801"/>
+		<borderitem edge="dnw" item="18802"/>
+		<borderitem edge="dne" item="18803"/>
+		<borderitem edge="dsw" item="18804"/>
+		<borderitem edge="dse" item="18805"/>
+	</border>
+
+	<border id="138"> -- brown sand border --
+		<borderitem edge="n"   item="9539"/>
+		<borderitem edge="e"   item="9542"/>
+		<borderitem edge="s"   item="8624"/>
+		<borderitem edge="w"   item="8625"/>
+		<borderitem edge="cnw" item="9545"/>
+		<borderitem edge="cne" item="9546"/>
+		<borderitem edge="csw" item="8628"/>
+		<borderitem edge="cse" item="9543"/>
+		<borderitem edge="dnw" item="8632"/>
+		<borderitem edge="dne" item="7803"/>
+		<borderitem edge="dsw" item="7806"/>
+		<borderitem edge="dse" item="8633"/>
+	</border>
+	
+	<border id="139"> -- dirt mud border --
+		<borderitem edge="n"   item="9708"/>
+		<borderitem edge="e"   item="9711"/>
+		<borderitem edge="s"   item="8794"/>
+		<borderitem edge="w"   item="9710"/>
+		<borderitem edge="cnw" item="9714"/>
+		<borderitem edge="cne" item="9715"/>
+		<borderitem edge="csw" item="9713"/>
+		<borderitem edge="cse" item="9712"/>
+		<borderitem edge="dnw" item="9717"/>
+		<borderitem edge="dne" item="9716"/>
+		<borderitem edge="dsw" item="9719"/>
+		<borderitem edge="dse" item="9718"/>
+	</border>
+	
+	<border id="140"> -- dark dirt mud border --
+		<borderitem edge="n"   item="8646"/>
+		<borderitem edge="e"   item="8659"/>
+		<borderitem edge="s"   item="9573"/>
+		<borderitem edge="w"   item="14815"/>
+		<borderitem edge="cnw" item="10507"/>
+		<borderitem edge="cne" item="12480"/>
+		<borderitem edge="csw" item="19284"/>
+		<borderitem edge="cse" item="17003"/>
+		<borderitem edge="dnw" item="12485"/>
+		<borderitem edge="dne" item="11525"/>
+		<borderitem edge="dsw" item="12861"/>
+		<borderitem edge="dse" item="12486"/>
+	</border>
+	
+	<border id="141"> -- unknown brown dirt border --
+		<borderitem edge="n"   item="19578"/>
+		<borderitem edge="e"   item="17301"/>
+		<borderitem edge="s"   item="15954"/>
+		<borderitem edge="w"   item="19580"/>
+		<borderitem edge="cnw" item="19584"/>
+		<borderitem edge="cne" item="19585"/>
+		<borderitem edge="csw" item="19583"/>
+		<borderitem edge="cse" item="19582"/>
+		<borderitem edge="dnw" item="19587"/>
+		<borderitem edge="dne" item="19586"/>
+		<borderitem edge="dsw" item="19589"/>
+		<borderitem edge="dse" item="19588"/>
+	</border>
+	
+	<border id="142"> -- pink sand border --
+		<borderitem edge="n"   item="9721"/>
+		<borderitem edge="e"   item="9722"/>
+		<borderitem edge="s"   item="7980"/>
+		<borderitem edge="w"   item="9724"/>
+		<borderitem edge="cnw" item="9725"/>
+		<borderitem edge="cne" item="9726"/>
+		<borderitem edge="csw" item="8812"/>
+		<borderitem edge="cse" item="9728"/>
+		<borderitem edge="dnw" item="9729"/>
+		<borderitem edge="dne" item="7987"/>
+		<borderitem edge="dsw" item="8816"/>
+		<borderitem edge="dse" item="8817"/>
+	</border>
+	
+	<border id="143"> -- dark sand border --
+		<borderitem edge="n"   item="11258"/>
+		<borderitem edge="e"   item="11269"/>
+		<borderitem edge="s"   item="12224"/>
+		<borderitem edge="w"   item="12215"/>
+		<borderitem edge="cnw" item="11260"/>
+		<borderitem edge="cne" item="12217"/>
+		<borderitem edge="csw" item="11262"/>
+		<borderitem edge="cse" item="12219"/>
+		<borderitem edge="dnw" item="12220"/>
+		<borderitem edge="dne" item="11265"/>
+		<borderitem edge="dsw" item="11266"/>
+		<borderitem edge="dse" item="12223"/>
+	</border>
+	
+	<border id="145"> -- mud sand brown border (unused) --
+		<borderitem edge="n"   item="9319"/>
+		<borderitem edge="e"   item="10161"/>
+		<borderitem edge="s"   item="10162"/>
+		<borderitem edge="w"   item="10163"/>
+		<borderitem edge="cnw" item="9249"/>
+		<borderitem edge="cne" item="10164"/>
+		<borderitem edge="csw" item="9248"/>
+		<borderitem edge="cse" item="9247"/>
+		<borderitem edge="dnw" item="8337"/>
+		<borderitem edge="dne" item="9250"/>
+		<borderitem edge="dsw" item="9252"/>
+		<borderitem edge="dse" item="10169"/>
+	</border>
+	
+	<border id="146"> -- light dirt border --
+		<borderitem edge="n"   item="10260"/>
+		<borderitem edge="e"   item="10262"/>
+		<borderitem edge="s"   item="10261"/>
+		<borderitem edge="w"   item="9346"/>
+		<borderitem edge="cnw" item="8434"/>
+		<borderitem edge="cne" item="9349"/>
+		<borderitem edge="csw" item="8432"/>
+		<borderitem edge="cse" item="8431"/>
+		<borderitem edge="dnw" item="9353"/>
+		<borderitem edge="dne" item="9354"/>
+		<borderitem edge="dsw" item="10269"/>
+		<borderitem edge="dse" item="9351"/>
+	</border>
+	
+	<border id="147"> -- cake tile border --
+		<borderitem edge="n"   item="12097"/>
+		<borderitem edge="e"   item="12098"/>
+		<borderitem edge="s"   item="11140"/>
+		<borderitem edge="w"   item="11143"/>
+		<borderitem edge="cnw" item="12108"/>
+		<borderitem edge="cne" item="12110"/>
+		<borderitem edge="csw" item="12106"/>
+		<borderitem edge="cse" item="11148"/>
+		<borderitem edge="dnw" item="10229"/>
+		<borderitem edge="dne" item="12103"/>
+		<borderitem edge="dsw" item="12101"/>
+		<borderitem edge="dse" item="12100"/>
+	</border>
+	
+	<border id="148"> -- venore swamp border --
+		<borderitem edge="n"   item="16314"/>
+		<borderitem edge="e"   item="12879"/>
+		<borderitem edge="s"   item="16313"/>
+		<borderitem edge="w"   item="16316"/>
+		<borderitem edge="cnw" item="16323"/>
+		<borderitem edge="cne" item="16324"/>
+		<borderitem edge="csw" item="16322"/>
+		<borderitem edge="cse" item="16321"/>
+		<borderitem edge="dnw" item="16319"/>
+		<borderitem edge="dne" item="13187"/>
+		<borderitem edge="dsw" item="13185"/>
+		<borderitem edge="dse" item="16317"/>
+	</border>
+	
+	<border id="149"> -- muddy floor border --
+		<borderitem edge="n"   item="8160"/>
+		<borderitem edge="e"   item="9905"/>
+		<borderitem edge="s"   item="9904"/>
+		<borderitem edge="w"   item="10820"/>
+		<borderitem edge="cnw" item="9912"/>
+		<borderitem edge="cne" item="10830"/>
+		<borderitem edge="csw" item="9915"/>
+		<borderitem edge="cse" item="9914"/>
+		<borderitem edge="dnw" item="10833"/>
+		<borderitem edge="dne" item="9917"/>
+		<borderitem edge="dsw" item="10836"/>
+		<borderitem edge="dse" item="10835"/>
+	</border>
+	
+	<border id="150"> -- venore muddy floor border --
+		<borderitem edge="n"   item="16288"/>
+		<borderitem edge="e"   item="16291"/>
+		<borderitem edge="s"   item="9853"/>
+		<borderitem edge="w"   item="16289"/>
+		<borderitem edge="cnw" item="16292"/>
+		<borderitem edge="cne" item="16293"/>
+		<borderitem edge="csw" item="12692"/>
+		<borderitem edge="cse" item="16294"/>
+		<borderitem edge="dnw" item="12693"/>
+		<borderitem edge="dne" item="16297"/>
+		<borderitem edge="dsw" item="16299"/>
+		<borderitem edge="dse" item="16298"/>
+	</border>
+	
+	<border id="151"> -- darkest mud border --
+		<borderitem edge="n"   item="10566"/>
+		<borderitem edge="e"   item="10567"/>
+		<borderitem edge="s"   item="10568"/>
+		<borderitem edge="w"   item="10569"/>
+		<borderitem edge="cnw" item="9653"/>
+		<borderitem edge="cne" item="10571"/>
+		<borderitem edge="csw" item="10572"/>
+		<borderitem edge="cse" item="9656"/>
+		<borderitem edge="dnw" item="7913"/>
+		<borderitem edge="dne" item="10575"/>
+		<borderitem edge="dsw" item="9659"/>
+		<borderitem edge="dse" item="9660"/>
+	</border>
+	
+	<border id="152"> -- purple mud border --
+		<borderitem edge="n"   item="9868"/>
+		<borderitem edge="e"   item="8955"/>
+		<borderitem edge="s"   item="10787"/>
+		<borderitem edge="w"   item="10788"/>
+		<borderitem edge="cnw" item="8130"/>
+		<borderitem edge="cne" item="10790"/>
+		<borderitem edge="csw" item="8960"/>
+		<borderitem edge="cse" item="8961"/>
+		<borderitem edge="dnw" item="8962"/>
+		<borderitem edge="dne" item="8963"/>
+		<borderitem edge="dsw" item="10795"/>
+		<borderitem edge="dse" item="9879"/>
+	</border>
+	
+	<border id="154"> -- mysterious border --
+		<borderitem edge="n"   item="10522"/>
+		<borderitem edge="e"   item="9606"/>
+		<borderitem edge="s"   item="7863"/>
+		<borderitem edge="w"   item="10525"/>
+		<borderitem edge="cnw" item="10526"/>
+		<borderitem edge="cne" item="10527"/>
+		<borderitem edge="csw" item="10528"/>
+		<borderitem edge="cse" item="9613"/>
+		<borderitem edge="dnw" item="10530"/>
+		<borderitem edge="dne" item="10531"/>
+		<borderitem edge="dsw" item="8700"/>
+		<borderitem edge="dse" item="9617"/>
+	</border>
+	
+	<border id="155"> -- dark spikes border --
+		<borderitem edge="n"   item="10382"/>
+		<borderitem edge="e"   item="10383"/>
+		<borderitem edge="s"   item="11298"/>
+		<borderitem edge="w"   item="11301"/>
+		<borderitem edge="cnw" item="10391"/>
+		<borderitem edge="cne" item="11309"/>
+		<borderitem edge="csw" item="11307"/>
+		<borderitem edge="cse" item="11306"/>
+		<borderitem edge="dnw" item="10387"/>
+		<borderitem edge="dne" item="11305"/>
+		<borderitem edge="dsw" item="11303"/>
+		<borderitem edge="dse" item="11302"/>
+	</border>
+	
+	<border id="156"> -- red spikes border --
+		<borderitem edge="n"   item="11287"/>
+		<borderitem edge="e"   item="10371"/>
+		<borderitem edge="s"   item="10369"/>
+		<borderitem edge="w"   item="11289"/>
+		<borderitem edge="cnw" item="11296"/>
+		<borderitem edge="cne" item="11297"/>
+		<borderitem edge="csw" item="11295"/>
+		<borderitem edge="cse" item="10377"/>
+		<borderitem edge="dnw" item="11292"/>
+		<borderitem edge="dne" item="9459"/>
+		<borderitem edge="dsw" item="10374"/>
+		<borderitem edge="dse" item="10373"/>
+	</border>
+	
+	<border id="157"> -- slime fungus border --
+		<borderitem edge="n"   item="12345"/>
+		<borderitem edge="e"   item="12084"/>
+		<borderitem edge="s"   item="12083"/>
+		<borderitem edge="w"   item="12346"/>
+		<borderitem edge="cnw" item="12353"/>
+		<borderitem edge="cne" item="11398"/>
+		<borderitem edge="csw" item="12352"/>
+		<borderitem edge="cse" item="11395"/>
+		<borderitem edge="dnw" item="12348"/>
+		<borderitem edge="dne" item="12347"/>
+		<borderitem edge="dsw" item="12350"/>
+		<borderitem edge="dse" item="12349"/>
+	</border>
+	
+	<border id="158"> -- rocky floor border --
+		<borderitem edge="n"   item="11401"/>
+		<borderitem edge="e"   item="11402"/>
+		<borderitem edge="s"   item="11400"/>
+		<borderitem edge="w"   item="12359"/>
+		<borderitem edge="cnw" item="373"/>
+		<borderitem edge="cne" item="12367"/>
+		<borderitem edge="csw" item="12365"/>
+		<borderitem edge="cse" item="12364"/>
+		<borderitem edge="dnw" item="12362"/>
+		<borderitem edge="dne" item="12363"/>
+		<borderitem edge="dsw" item="12361"/>
+		<borderitem edge="dse" item="11404"/>
+	</border>
+	
+	<border id="159"> -- blue sea floor border --
+		<borderitem edge="n"   item="13540"/>
+		<borderitem edge="e"   item="10640"/>
+		<borderitem edge="s"   item="11594"/>
+		<borderitem edge="w"   item="13542"/>
+		<borderitem edge="cnw" item="13549"/>
+		<borderitem edge="cne" item="12561"/>
+		<borderitem edge="csw" item="13548"/>
+		<borderitem edge="cse" item="13547"/>
+		<borderitem edge="dnw" item="13545"/>
+		<borderitem edge="dne" item="13546"/>
+		<borderitem edge="dsw" item="10643"/>
+		<borderitem edge="dse" item="13543"/>
+	</border>
+	
+	<border id="160"> -- brown/green sea floor border --
+		<borderitem edge="n"   item="11699"/>
+		<borderitem edge="e"   item="12656"/>
+		<borderitem edge="s"   item="13811"/>
+		<borderitem edge="w"   item="13814"/>
+		<borderitem edge="cnw" item="12665"/>
+		<borderitem edge="cne" item="12666"/>
+		<borderitem edge="csw" item="12664"/>
+		<borderitem edge="cse" item="4065"/>
+		<borderitem edge="dnw" item="12661"/>
+		<borderitem edge="dne" item="12662"/>
+		<borderitem edge="dsw" item="13816"/>
+		<borderitem edge="dse" item="12659"/>
+	</border>
+	
+	<border id="161"> -- crystal floor border --
+		<borderitem edge="n"   item="13302"/>
+		<borderitem edge="e"   item="14780"/>
+		<borderitem edge="s"   item="14778"/>
+		<borderitem edge="w"   item="14781"/>
+		<borderitem edge="cnw" item="14788"/>
+		<borderitem edge="cne" item="14789"/>
+		<borderitem edge="csw" item="14787"/>
+		<borderitem edge="cse" item="14786"/>
+		<borderitem edge="dnw" item="14784"/>
+		<borderitem edge="dne" item="14785"/>
+		<borderitem edge="dsw" item="14783"/>
+		<borderitem edge="dse" item="14782"/>
+	</border>
+	
+	<border id="162"> -- crystal floor depth border --
+		<borderitem edge="n"   item="14791"/>
+		<borderitem edge="e"   item="14792"/>
+		<borderitem edge="s"   item="14790"/>
+		<borderitem edge="w"   item="14793"/>
+		<borderitem edge="cnw" item="12336"/>
+		<borderitem edge="cne" item="13324"/>
+		<borderitem edge="csw" item="12335"/>
+		<borderitem edge="cse" item="14798"/>
+		<borderitem edge="dnw" item="14796"/>
+		<borderitem edge="dne" item="14797"/>
+		<borderitem edge="dsw" item="12331"/>
+		<borderitem edge="dse" item="14794"/>
+	</border>
+	
+	<border id="163"> -- basalt border --
+		<borderitem edge="n"   item="13531"/>
+		<borderitem edge="e"   item="15006"/>
+		<borderitem edge="s"   item="13530"/>
+		<borderitem edge="w"   item="13534"/>
+		<borderitem edge="cnw" item="15014"/>
+		<borderitem edge="cne" item="13542"/>
+		<borderitem edge="csw" item="13540"/>
+		<borderitem edge="cse" item="15012"/>
+		<borderitem edge="dnw" item="15010"/>
+		<borderitem edge="dne" item="15011"/>
+		<borderitem edge="dsw" item="13536"/>
+		<borderitem edge="dse" item="15008"/>
+	</border>
+	
+	<border id="164"> -- mold border --
+		<borderitem edge="n"   item="15029"/>
+		<borderitem edge="e"   item="15030"/>
+		<borderitem edge="s"   item="15028"/>
+		<borderitem edge="w"   item="15031"/>
+		<borderitem edge="cnw" item="13567"/>
+		<borderitem edge="cne" item="13568"/>
+		<borderitem edge="csw" item="15037"/>
+		<borderitem edge="cse" item="13565"/>
+		<borderitem edge="dnw" item="15034"/>
+		<borderitem edge="dne" item="15035"/>
+		<borderitem edge="dsw" item="15033"/>
+		<borderitem edge="dse" item="15032"/>
+	</border>
+	
+	<border id="165"> -- mushroom sponge border --
+		<borderitem edge="n"   item="13695"/>
+		<borderitem edge="e"   item="15586"/>
+		<borderitem edge="s"   item="14184"/>
+		<borderitem edge="w"   item="13697"/>
+		<borderitem edge="cnw" item="15594"/>
+		<borderitem edge="cne" item="15595"/>
+		<borderitem edge="csw" item="14193"/>
+		<borderitem edge="cse" item="14192"/>
+		<borderitem edge="dnw" item="13724"/>
+		<borderitem edge="dne" item="14191"/>
+		<borderitem edge="dsw" item="14189"/>
+		<borderitem edge="dse" item="13698"/>
+	</border>
+	
+	<border id="166"> -- salt floor border --
+		<borderitem edge="n"   item="15651"/>
+		<borderitem edge="e"   item="14401"/>
+		<borderitem edge="s"   item="15652"/>
+		<borderitem edge="w"   item="15654"/>
+		<borderitem edge="cnw" item="15657"/>
+		<borderitem edge="cne" item="15658"/>
+		<borderitem edge="csw" item="14263"/>
+		<borderitem edge="cse" item="15655"/>
+		<borderitem edge="dnw" item="15661"/>
+		<borderitem edge="dne" item="15662"/>
+		<borderitem edge="dsw" item="14267"/>
+		<borderitem edge="dse" item="15659"/>
+	</border>
+	
+	<border id="167"> -- cookie border --
+		<borderitem edge="n"   item="15663"/>
+		<borderitem edge="e"   item="15665"/>
+		<borderitem edge="s"   item="15664"/>
+		<borderitem edge="w"   item="15666"/>
+		<borderitem edge="cnw" item="15669"/>
+		<borderitem edge="cne" item="14277"/>
+		<borderitem edge="csw" item="15668"/>
+		<borderitem edge="cse" item="14274"/>
+		<borderitem edge="dnw" item="15673"/>
+		<borderitem edge="dne" item="15674"/>
+		<borderitem edge="dsw" item="15672"/>
+		<borderitem edge="dse" item="15671"/>
+	</border>
+	
+	<border id="168"> -- branches border --
+		<borderitem edge="n"   item="18470"/>
+		<borderitem edge="e"   item="18814"/>
+		<borderitem edge="s"   item="2543"/>
+		<borderitem edge="w"   item="18471"/>
+		<borderitem edge="cnw" item="18472"/>
+		<borderitem edge="cne" item="16183"/>
+		<borderitem edge="csw" item="14841"/>
+		<borderitem edge="cse" item="16185"/>
+		<borderitem edge="dnw" item="18476"/>
+		<borderitem edge="dne" item="2217"/>
+		<borderitem edge="dsw" item="16188"/>
+		<borderitem edge="dse" item="18479"/>
+	</border>
+	
+	<border id="169"> -- grey floor (unknown4) border --
+		<borderitem edge="n"   item="19861"/>
+		<borderitem edge="e"   item="19864"/>
+		<borderitem edge="s"   item="14957"/>
+		<borderitem edge="w"   item="17583"/>
+		<borderitem edge="cnw" item="14962"/>
+		<borderitem edge="cne" item="14963"/>
+		<borderitem edge="csw" item="19866"/>
+		<borderitem edge="cse" item="17585"/>
+		<borderitem edge="dnw" item="17590"/>
+		<borderitem edge="dne" item="19869"/>
+		<borderitem edge="dsw" item="19872"/>
+		<borderitem edge="dse" item="19871"/>
+	</border>
+	
+	<border id="170"> -- serpent seacrest ground border --
+		<borderitem edge="n"   item="19252"/>
+		<borderitem edge="e"   item="19254"/>
+		<borderitem edge="s"   item="21587"/>
+		<borderitem edge="w"   item="21589"/>
+		<borderitem edge="cnw" item="19262"/>
+		<borderitem edge="cne" item="21597"/>
+		<borderitem edge="csw" item="19261"/>
+		<borderitem edge="cse" item="19260"/>
+		<borderitem edge="dnw" item="21593"/>
+		<borderitem edge="dne" item="21592"/>
+		<borderitem edge="dsw" item="21591"/>
+		<borderitem edge="dse" item="21590"/>
+	</border>
+	
+	<border id="171"> -- muddy water border --
+		<borderitem edge="n"   item="8662"/>
+		<borderitem edge="e"   item="8665"/>
+		<borderitem edge="s"   item="8663"/>
+		<borderitem edge="w"   item="9580"/>
+		<borderitem edge="cnw" item="10502"/>
+		<borderitem edge="cne" item="8668"/>
+		<borderitem edge="csw" item="9583"/>
+		<borderitem edge="cse" item="9582"/>
+		<borderitem edge="dnw" item="9588"/>
+		<borderitem edge="dne" item="8673"/>
+		<borderitem edge="dsw" item="9586"/>
+		<borderitem edge="dse" item="9587"/>
+	</border>
+	
+	<border id="172"> -- acid border --
+		<borderitem edge="n"   item="10595"/>
+		<borderitem edge="e"   item="9677"/>
+		<borderitem edge="s"   item="10593"/>
+		<borderitem edge="w"   item="10596"/>
+		<borderitem edge="cnw" item="9686"/>
+		<borderitem edge="cne" item="9687"/>
+		<borderitem edge="csw" item="9685"/>
+		<borderitem edge="cse" item="7940"/>
+		<borderitem edge="dnw" item="10598"/>
+		<borderitem edge="dne" item="9680"/>
+		<borderitem edge="dsw" item="10600"/>
+		<borderitem edge="dse" item="8766"/>
+	</border>
+	
+	<border id="173"> -- dirty water border --
+		<borderitem edge="n"   item="12583"/>
+		<borderitem edge="e"   item="11628"/>
+		<borderitem edge="s"   item="11629"/>
+		<borderitem edge="w"   item="11630"/>
+		<borderitem edge="cnw" item="11635"/>
+		<borderitem edge="cne" item="11636"/>
+		<borderitem edge="csw" item="11637"/>
+		<borderitem edge="cse" item="12594"/>
+		<borderitem edge="dnw" item="11631"/>
+		<borderitem edge="dne" item="12588"/>
+		<borderitem edge="dsw" item="11633"/>
+		<borderitem edge="dse" item="11634"/>
+	</border>
+	
+	<border id="174"> -- shallow water border --
+		<borderitem edge="n"   item="9196"/>
+		<borderitem edge="e"   item="9199"/>
+		<borderitem edge="s"   item="9197"/>
+		<borderitem edge="w"   item="9198"/>
+		<borderitem edge="cnw" item="9203"/>
+		<borderitem edge="cne" item="9202"/>
+		<borderitem edge="csw" item="8285"/>
+		<borderitem edge="cse" item="9200"/>
+		<borderitem edge="dnw" item="10124"/>
+		<borderitem edge="dne" item="9207"/>
+		<borderitem edge="dsw" item="9204"/>
+		<borderitem edge="dse" item="9205"/>
+	</border>
+	
+	<border id="175"> -- small brook water border --
+		<borderitem edge="n"   item="16562"/>
+		<borderitem edge="e"   item="18845"/>
+		<borderitem edge="s"   item="16563"/>
+		<borderitem edge="w"   item="18844"/>
+		<borderitem edge="cnw" item="16569"/>
+		<borderitem edge="cne" item="18848"/>
+		<borderitem edge="csw" item="18847"/>
+		<borderitem edge="cse" item="18846"/>
+		<borderitem edge="dnw" item="18852"/>
+		<borderitem edge="dne" item="18853"/>
+		<borderitem edge="dsw" item="18850"/>
+		<borderitem edge="dse" item="18851"/>
+	</border>
+	
+	<border id="176"> -- crystal dirt border --
+		<borderitem edge="n"   item="14658"/>
+		<borderitem edge="e"   item="17339"/>
+		<borderitem edge="s"   item="17337"/>
+		<borderitem edge="w"   item="19618"/>
+		<borderitem edge="cnw" item="19622"/>
+		<borderitem edge="cne" item="19623"/>
+		<borderitem edge="csw" item="19621"/>
+		<borderitem edge="cse" item="17340"/>
+		<borderitem edge="dnw" item="17345"/>
+		<borderitem edge="dne" item="19624"/>
+		<borderitem edge="dsw" item="19627"/>
+		<borderitem edge="dse" item="17346"/>
+	</border>
+	
+	<border id="177"> -- coubblestone border --
+		<borderitem edge="n"   item="14844"/>
+		<borderitem edge="e"   item="14845"/>
+		<borderitem edge="s"   item="13366"/>
+		<borderitem edge="w"   item="14846"/>
+		<borderitem edge="cnw" item="17479"/>
+		<borderitem edge="cne" item="14854"/>
+		<borderitem edge="csw" item="14852"/>
+		<borderitem edge="cse" item="17477"/>
+		<borderitem edge="dnw" item="14849"/>
+		<borderitem edge="dne" item="17476"/>
+		<borderitem edge="dsw" item="14848"/>
+		<borderitem edge="dse" item="17473"/>
+	</border>
+	
+	<border id="178"> -- oramond pavement border --
+		<borderitem edge="n"   item="20381"/>
+		<borderitem edge="e"   item="18101"/>
+		<borderitem edge="s"   item="20380"/>
+		<borderitem edge="w"   item="15581"/>
+		<borderitem edge="cnw" item="20390"/>
+		<borderitem edge="cne" item="20391"/>
+		<borderitem edge="csw" item="20389"/>
+		<borderitem edge="cse" item="20388"/>
+		<borderitem edge="dnw" item="20386"/>
+		<borderitem edge="dne" item="20387"/>
+		<borderitem edge="dsw" item="18104"/>
+		<borderitem edge="dse" item="18103"/>
+	</border>
+	
+	<border id="179"> -- oramond border --
+		<borderitem edge="n"   item="16150"/>
+		<borderitem edge="e"   item="18445"/>
+		<borderitem edge="s"   item="16149"/>
+		<borderitem edge="w"   item="18446"/>
+		<borderitem edge="cnw" item="20770"/>
+		<borderitem edge="cne" item="18454"/>
+		<borderitem edge="csw" item="20769"/>
+		<borderitem edge="cse" item="13341"/>
+		<borderitem edge="dnw" item="18449"/>
+		<borderitem edge="dne" item="20767"/>
+		<borderitem edge="dsw" item="16154"/>
+		<borderitem edge="dse" item="20764"/>
+	</border>
+	
+	<border id="180"> -- oramond other pavement border --
+		<borderitem edge="n"   item="15755"/>
+		<borderitem edge="e"   item="20548"/>
+		<borderitem edge="s"   item="20546"/>
+		<borderitem edge="w"   item="20549"/>
+		<borderitem edge="cnw" item="18275"/>
+		<borderitem edge="cne" item="18276"/>
+		<borderitem edge="csw" item="20555"/>
+		<borderitem edge="cse" item="20554"/>
+		<borderitem edge="dnw" item="20552"/>
+		<borderitem edge="dne" item="20553"/>
+		<borderitem edge="dsw" item="20551"/>
+		<borderitem edge="dse" item="20550"/>
+	</border>
+	
+	<border id="181"> -- venore cobblestone border --
+		<borderitem edge="n"   item="17482"/>
+		<borderitem edge="e"   item="14857"/>
+		<borderitem edge="s"   item="13378"/>
+		<borderitem edge="w"   item="13382"/>
+		<borderitem edge="cnw" item="17491"/>
+		<borderitem edge="cne" item="17492"/>
+		<borderitem edge="csw" item="13388"/>
+		<borderitem edge="cse" item="4428"/>
+		<borderitem edge="dnw" item="13385"/>
+		<borderitem edge="dne" item="17488"/>
+		<borderitem edge="dsw" item="17486"/>
+		<borderitem edge="dse" item="17485"/>
+	</border>
+	
+	<border id="182"> -- venore plaster border --
+		<borderitem edge="n"   item="13393"/>
+		<borderitem edge="e"   item="17495"/>
+		<borderitem edge="s"   item="13392"/>
+		<borderitem edge="w"   item="17496"/>
+		<borderitem edge="cnw" item="14877"/>
+		<borderitem edge="cne" item="17504"/>
+		<borderitem edge="csw" item="17502"/>
+		<borderitem edge="cse" item="17501"/>
+		<borderitem edge="dnw" item="17499"/>
+		<borderitem edge="dne" item="17500"/>
+		<borderitem edge="dsw" item="17498"/>
+		<borderitem edge="dse" item="13396"/>
+	</border>
+	
+	<border id="183"> -- terracotta border --
+		<borderitem edge="n"   item="12377"/>
+		<borderitem edge="e"   item="13450"/>
+		<borderitem edge="s"   item="14922"/>
+		<borderitem edge="w"   item="14925"/>
+		<borderitem edge="cnw" item="17558"/>
+		<borderitem edge="cne" item="14934"/>
+		<borderitem edge="csw" item="14932"/>
+		<borderitem edge="cse" item="17556"/>
+		<borderitem edge="dnw" item="14929"/>
+		<borderitem edge="dne" item="14930"/>
+		<borderitem edge="dsw" item="12688"/>
+		<borderitem edge="dse" item="17552"/>
+	</border>
+	
+	<border id="184"> -- roshamuul border --
+		<borderitem edge="n"   item="19849"/>
+		<borderitem edge="e"   item="17572"/>
+		<borderitem edge="s"   item="17570"/>
+		<borderitem edge="w"   item="17571"/>
+		<borderitem edge="cnw" item="19855"/>
+		<borderitem edge="cne" item="17576"/>
+		<borderitem edge="csw" item="19854"/>
+		<borderitem edge="cse" item="17573"/>
+		<borderitem edge="dnw" item="14953"/>
+		<borderitem edge="dne" item="19857"/>
+		<borderitem edge="dsw" item="19860"/>
+		<borderitem edge="dse" item="13480"/>
+	</border>
+	
+	<border id="185"> -- unknown1 border --
+		<borderitem edge="n"   item="13494"/>
+		<borderitem edge="e"   item="19876"/>
+		<borderitem edge="s"   item="14969"/>
+		<borderitem edge="w"   item="14970"/>
+		<borderitem edge="cnw" item="19879"/>
+		<borderitem edge="cne" item="14975"/>
+		<borderitem edge="csw" item="17598"/>
+		<borderitem edge="cse" item="19877"/>
+		<borderitem edge="dnw" item="17602"/>
+		<borderitem edge="dne" item="17601"/>
+		<borderitem edge="dsw" item="19884"/>
+		<borderitem edge="dse" item="17603"/>
+	</border>
+	
+	<border id="186"> -- darkest wooden floor border --
+		<borderitem edge="n"   item="8654"/>
+		<borderitem edge="s"   item="19131"/>
+	</border>
+	
+	<border id="187"> -- light wooden floor border --
+		<borderitem edge="n"   item="13732"/>
+		<borderitem edge="e"   item="14199"/>
+		<borderitem edge="s"   item="14197"/>
+		<borderitem edge="w"   item="15600"/>
+		<borderitem edge="cnw" item="14207"/>
+		<borderitem edge="cne" item="11629"/>
+		<borderitem edge="csw" item="15606"/>
+		<borderitem edge="cse" item="11526"/>
+		<borderitem edge="dnw" item="15613"/>
+		<borderitem edge="dne" item="13746"/>
+		<borderitem edge="dsw" item="14215"/>
+		<borderitem edge="dse" item="13748"/>
+	</border>
+	
+	<border id="188"> -- timber floor border --
+		<borderitem edge="n"   item="11753"/>
+		<borderitem edge="e"   item="11754"/>
+		<borderitem edge="s"   item="11752"/>
+		<borderitem edge="w"   item="9882"/>
+		<borderitem edge="cnw" item="11762"/>
+		<borderitem edge="cne" item="9890"/>
+		<borderitem edge="csw" item="10805"/>
+		<borderitem edge="cse" item="11760"/>
+		<borderitem edge="dnw" item="11758"/>
+		<borderitem edge="dne" item="9886"/>
+		<borderitem edge="dsw" item="11757"/>
+		<borderitem edge="dse" item="8969"/>
+	</border>
+	
+	<border id="189"> -- grimy wooden plank horizontal border --
+		<borderitem edge="n"   item="15283"/>
+		<borderitem edge="e"   item="15277"/>
+		<borderitem edge="s"   item="15279"/>
+		<borderitem edge="w"   item="16626"/>
+		<borderitem edge="cnw" item="12713"/>
+		<borderitem edge="cne" item="16629"/>
+		<borderitem edge="csw" item="16625"/>
+		<borderitem edge="cse" item="16623"/>
+	</border>
+	
+	<border id="190"> -- grimy wooden plank vertical border --
+		<borderitem edge="n"   item="12908"/>
+		<borderitem edge="e"   item="12716"/>
+		<borderitem edge="s"   item="15287"/>
+		<borderitem edge="w"   item="16634"/>
+		<borderitem edge="cnw" item="12907"/>
+		<borderitem edge="cne" item="16637"/>
+		<borderitem edge="csw" item="15288"/>
+		<borderitem edge="cse" item="16631"/>
+	</border>
+	
+	<border id="191"> -- pink wooden plank border --
+		<borderitem edge="n"   item="15254"/>
+		<borderitem edge="e"   item="15257"/>
+		<borderitem edge="s"   item="15236"/>
+		<borderitem edge="w"   item="15253"/>
+		<borderitem edge="cnw" item="16598"/>
+		<borderitem edge="cne" item="15256"/>
+		<borderitem edge="csw" item="16595"/>
+		<borderitem edge="cse" item="16580"/>
+	</border>
+	
+	<border id="192"> -- yellow pavement border --
+		<borderitem edge="n"   item="8585"/>
+		<borderitem edge="e"   item="7756"/>
+		<borderitem edge="s"   item="9500"/>
+		<borderitem edge="w"   item="673"/>
+		<borderitem edge="cnw" item="9510"/>
+		<borderitem edge="cne" item="9511"/>
+		<borderitem edge="csw" item="9509"/>
+		<borderitem edge="cse" item="9508"/>
+		<borderitem edge="dnw" item="8590"/>
+		<borderitem edge="dne" item="9507"/>
+		<borderitem edge="dsw" item="9505"/>
+		<borderitem edge="dse" item="9504"/>
+	</border>
+	
+	<border id="193"> -- dark pavement border --
+		<borderitem edge="n"   item="10509"/>
+		<borderitem edge="e"   item="9593"/>
+		<borderitem edge="s"   item="7847"/>
+		<borderitem edge="w"   item="9594"/>
+		<borderitem edge="cnw" item="8685"/>
+		<borderitem edge="cne" item="9602"/>
+		<borderitem edge="csw" item="9600"/>
+		<borderitem edge="cse" item="8683"/>
+		<borderitem edge="dnw" item="9597"/>
+		<borderitem edge="dne" item="779"/>
+		<borderitem edge="dsw" item="10513"/>
+		<borderitem edge="dse" item="10512"/>
+	</border>
+	
+	<border id="194"> -- serpent ground border --
+		<borderitem edge="n"   item="9941"/>
+		<borderitem edge="e"   item="5712"/>
+		<borderitem edge="s"   item="9026"/>
+		<borderitem edge="w"   item="9029"/>
+		<borderitem edge="cnw" item="9036"/>
+		<borderitem edge="cne" item="9037"/>
+		<borderitem edge="csw" item="9035"/>
+		<borderitem edge="cse" item="9948"/>
+		<borderitem edge="dnw" item="9946"/>
+		<borderitem edge="dne" item="9947"/>
+		<borderitem edge="dsw" item="9945"/>
+		<borderitem edge="dse" item="9944"/>
+	</border>
+	
+	<border id="195"> -- ice stone floor border --
+		<borderitem edge="n"   item="14444"/>
+		<borderitem edge="e"   item="15836"/>
+		<borderitem edge="s"   item="14445"/>
+		<borderitem edge="w"   item="14447"/>
+		<borderitem edge="cnw" item="12950"/>
+		<borderitem edge="cne" item="14451"/>
+		<borderitem edge="csw" item="15839"/>
+		<borderitem edge="cse" item="15838"/>
+		<borderitem edge="dnw" item="15844"/>
+		<borderitem edge="dne" item="15845"/>
+		<borderitem edge="dsw" item="12953"/>
+		<borderitem edge="dse" item="14452"/>
+	</border>
+	
+	<border id="196"> -- hive strucutre --
+		<borderitem edge="n"   item="13039"/>
+		<borderitem edge="e"   item="11099"/>
+		<borderitem edge="s"   item="13041"/>
+		<borderitem edge="w"   item="13040"/>
+		<borderitem edge="cnw" item="12056"/>
+		<borderitem edge="cne" item="13044"/>
+		<borderitem edge="csw" item="13046"/>
+		<borderitem edge="cse" item="168"/>
+		<borderitem edge="dnw" item="13047"/>
+		<borderitem edge="dne" item="13048"/>
+		<borderitem edge="dsw" item="427"/>
+		<borderitem edge="dse" item="13049"/>
+	</border>
+	
+	<border id="197"> -- red hive structure --
+		<borderitem edge="n"   item="13055"/>
+		<borderitem edge="e"   item="13060"/>
+		<borderitem edge="s"   item="13059"/>
+		<borderitem edge="w"   item="13056"/>
+		<borderitem edge="cnw" item="13061"/>
+		<borderitem edge="cne" item="596"/>
+		<borderitem edge="csw" item="13064"/>
+		<borderitem edge="cse" item="616"/>
+		<borderitem edge="dnw" item="857"/>
+		<borderitem edge="dne" item="858"/>
+		<borderitem edge="dsw" item="913"/>
+		<borderitem edge="dse" item="13067"/>
+	</border>
+	
+	<border id="198"> -- dark hive structure --
+		<borderitem edge="n"   item="13237"/>
+		<borderitem edge="e"   item="13240"/>
+		<borderitem edge="s"   item="13239"/>
+		<borderitem edge="w"   item="13238"/>
+		<borderitem edge="cnw" item="12254"/>
+		<borderitem edge="cne" item="13242"/>
+		<borderitem edge="csw" item="11301"/>
+		<borderitem edge="cse" item="13243"/>
+		<borderitem edge="dnw" item="13245"/>
+		<borderitem edge="dne" item="12144"/>
+		<borderitem edge="dsw" item="12145"/>
+		<borderitem edge="dse" item="13247"/>
+	</border>
+	
+	<border id="199"> -- colourful honeycomb --
+		<borderitem edge="n"   item="11826"/>
+		<borderitem edge="e"   item="11831"/>
+		<borderitem edge="s"   item="13944"/>
+		<borderitem edge="w"   item="13947"/>
+		<borderitem edge="cnw" item="11824"/>
+		<borderitem edge="cne" item="12814"/>
+		<borderitem edge="csw" item="13945"/>
+		<borderitem edge="cse" item="12806"/>
+		<borderitem edge="dnw" item="12812"/>
+		<borderitem edge="dne" item="13952"/>
+		<borderitem edge="dsw" item="13946"/>
+		<borderitem edge="dse" item="13955"/>
+	</border>
+	
+	<border id="200"> -- bland honeycomb --
+		<borderitem edge="n"   item="11841"/>
+		<borderitem edge="e"   item="13966"/>
+		<borderitem edge="s"   item="13957"/>
+		<borderitem edge="w"   item="13960"/>
+		<borderitem edge="cnw" item="12826"/>
+		<borderitem edge="cne" item="13964"/>
+		<borderitem edge="csw" item="12823"/>
+		<borderitem edge="cse" item="12821"/>
+		<borderitem edge="dnw" item="13962"/>
+		<borderitem edge="dne" item="13965"/>
+		<borderitem edge="dsw" item="13959"/>
+		<borderitem edge="dse" item="10889"/>
+	</border>
+	
+	<border id="201"> -- ocean floor --
+		<borderitem edge="n"   item="5426"/>
+		<borderitem edge="e"   item="5426"/>
+		<borderitem edge="s"   item="5426"/>
+		<borderitem edge="w"   item="5426"/>
+		<borderitem edge="cnw" item="5434"/>
+		<borderitem edge="cne" item="5437"/>
+		<borderitem edge="csw" item="5434"/>
+		<borderitem edge="cse" item="5434"/>
+		<borderitem edge="dnw" item="5432"/>
+		<borderitem edge="dne" item="5432"/>
+		<borderitem edge="dsw" item="5430"/>
+		<borderitem edge="dse" item="5430"/>
+	</border>
+	
+	<border id="202"> -- krailos grass --
+		<borderitem edge="n"   item="20028"/>
+		<borderitem edge="e"   item="13666"/>
+		<borderitem edge="s"   item="22372"/>
+		<borderitem edge="w"   item="22363"/>
+		<borderitem edge="cnw" item="20030"/>
+		<borderitem edge="cne" item="15128"/>
+		<borderitem edge="csw" item="15129"/>
+		<borderitem edge="cse" item="17753"/>
+		<borderitem edge="dnw" item="22368"/>
+		<borderitem edge="dne" item="17755"/>
+		<borderitem edge="dsw" item="22370"/>
+		<borderitem edge="dse" item="20037"/>
+	</border>
+	
+	<border id="203"> -- krailos dirt --
+		<borderitem edge="n"   item="22386"/>
+		<borderitem edge="e"   item="20063"/>
+		<borderitem edge="s"   item="22396"/>
+		<borderitem edge="w"   item="22387"/>
+		<borderitem edge="cnw" item="22388"/>
+		<borderitem edge="cne" item="22389"/>
+		<borderitem edge="csw" item="20056"/>
+		<borderitem edge="cse" item="20057"/>
+		<borderitem edge="dnw" item="20058"/>
+		<borderitem edge="dne" item="22393"/>
+		<borderitem edge="dsw" item="22394"/>
+		<borderitem edge="dse" item="22395"/>
+	</border>
+	
+	<border id="204"> -- dark scaled ground --
+		<borderitem edge="n"   item="20689"/>
+		<borderitem edge="e"   item="23063"/>
+		<borderitem edge="s"   item="23057"/>
+		<borderitem edge="w"   item="20695"/>
+		<borderitem edge="cnw" item="23078"/>
+		<borderitem edge="cne" item="23075"/>
+		<borderitem edge="csw" item="23072"/>
+		<borderitem edge="cse" item="23069"/>
+		<borderitem edge="dnw" item="20719"/>
+		<borderitem edge="dne" item="18399"/>
+		<borderitem edge="dsw" item="23084"/>
+		<borderitem edge="dse" item="20710"/>
+	</border>
+	
+	<border id="205"> -- unknown7 --
+		<borderitem edge="n"   item="23100"/>
+		<borderitem edge="e"   item="20730"/>
+		<borderitem edge="s"   item="20728"/>
+		<borderitem edge="w"   item="23102"/>
+		<borderitem edge="cnw" item="20735"/>
+		<borderitem edge="cne" item="23105"/>
+		<borderitem edge="csw" item="23104"/>
+		<borderitem edge="cse" item="20732"/>
+		<borderitem edge="dnw" item="20739"/>
+		<borderitem edge="dne" item="20738"/>
+		<borderitem edge="dsw" item="23108"/>
+		<borderitem edge="dse" item="18419"/>
+	</border>
+	
+	<border id="206"> -- krailos orange --
+		<borderitem edge="n"   item="22422"/>
+		<borderitem edge="e"   item="20089"/>
+		<borderitem edge="s"   item="22424"/>
+		<borderitem edge="w"   item="22425"/>
+		<borderitem edge="cnw" item="20092"/>
+		<borderitem edge="cne" item="22427"/>
+		<borderitem edge="csw" item="20094"/>
+		<borderitem edge="cse" item="20095"/>
+		<borderitem edge="dnw" item="20096"/>
+		<borderitem edge="dne" item="22431"/>
+		<borderitem edge="dsw" item="22432"/>
+		<borderitem edge="dse" item="22433"/>
+	</border>
+	
+	<border id="207"> -- krailos yellow --
+		<borderitem edge="n"   item="17832"/>
+		<borderitem edge="e"   item="22447"/>
+		<borderitem edge="s"   item="22448"/>
+		<borderitem edge="w"   item="22449"/>
+		<borderitem edge="cnw" item="20116"/>
+		<borderitem edge="cne" item="22451"/>
+		<borderitem edge="csw" item="22452"/>
+		<borderitem edge="cse" item="22453"/>
+		<borderitem edge="dnw" item="20120"/>
+		<borderitem edge="dne" item="22455"/>
+		<borderitem edge="dsw" item="15267"/>
+		<borderitem edge="dse" item="17843"/>
+	</border>
+	
+	<border id="208"> -- krailos purple --
+		<borderitem edge="n"   item="22434"/>
+		<borderitem edge="e"   item="22435"/>
+		<borderitem edge="s"   item="22436"/>
+		<borderitem edge="w"   item="22437"/>
+		<borderitem edge="cnw" item="15222"/>
+		<borderitem edge="cne" item="22439"/>
+		<borderitem edge="csw" item="20106"/>
+		<borderitem edge="cse" item="22441"/>
+		<borderitem edge="dnw" item="22442"/>
+		<borderitem edge="dne" item="15231"/>
+		<borderitem edge="dsw" item="17830"/>
+		<borderitem edge="dse" item="17831"/>
+	</border>
+	
+	<border id="209"> -- unknown5 --
+		<borderitem edge="n"   item="20963"/>
+		<borderitem edge="e"   item="18643"/>
+		<borderitem edge="s"   item="20962"/>
+		<borderitem edge="w"   item="18644"/>
+		<borderitem edge="dnw" item="20965"/>
+		<borderitem edge="dne" item="20964"/>
+		<borderitem edge="dsw" item="20966"/>
+		<borderitem edge="dse" item="20967"/>
+		<borderitem edge="cnw" item="18653"/>
+		<borderitem edge="cne" item="20971"/>
+		<borderitem edge="csw" item="18652"/>
+		<borderitem edge="cse" item="18651"/>
+	</border>
+	
+	<border id="210"> -- unknown6 pink acid --
+		<borderitem edge="n"   item="19447"/>
+		<borderitem edge="e"   item="21778"/>
+		<borderitem edge="s"   item="19446"/>
+		<borderitem edge="w"   item="21779"/>
+		<borderitem edge="cnw" item="21789"/>
+		<borderitem edge="cne" item="19456"/>
+		<borderitem edge="csw" item="19454"/>
+		<borderitem edge="cse" item="21786"/>
+		<borderitem edge="dnw" item="19449"/>
+		<borderitem edge="dne" item="19448"/>
+		<borderitem edge="dsw" item="17170"/>
+		<borderitem edge="dse" item="21785"/>
+	</border>
+	
+	<border id="211"> -- lava new border --
+		<borderitem edge="n"   item="14100"/>
+		<borderitem edge="e"   item="14101"/>
+		<borderitem edge="s"   item="14102"/>
+		<borderitem edge="w"   item="9600"/>
+		<borderitem edge="cnw" item="10097"/>
+		<borderitem edge="cne" item="3993"/>
+		<borderitem edge="csw" item="10068"/>
+		<borderitem edge="cse" item="14104"/>
+		<borderitem edge="dnw" item="14110"/>
+		<borderitem edge="dne" item="12032"/>
+		<borderitem edge="dsw" item="14109"/>
+		<borderitem edge="dse" item="10204"/>
+	</border>
+	
+	<border id="212"> -- scale roof --
+		<borderitem edge="n"   item="9059"/>
+		<borderitem edge="e"   item="9061"/>
+		<borderitem edge="s"   item="9969"/>
+		<borderitem edge="w"   item="9975"/>
+		<borderitem edge="cnw" item="9060"/>
+		<borderitem edge="cne" item="9971"/>
+		<borderitem edge="csw" item="9057"/>
+		<borderitem edge="cse" item="9968"/>
+		<borderitem edge="dnw" item="9066"/>
+		<borderitem edge="dne" item="9065"/>
+		<borderitem edge="dsw" item="6841"/>
+		<borderitem edge="dse" item="9976"/>
+	</border>
+	
+	<border id="213"> -- rocky wall bottoms --
+		<borderitem edge="n"      item="11461"/>
+		<borderitem edge="w"      item="11528"/>
+		<borderitem edge="cne"    item="11471"/>
+		<borderitem edge="dnw"    item="11466"/>
+	</border>
+	
+	<border id="214"> -- striped marquee red white (vertical) --
+		<borderitem edge="n"   item="5190"/>
+		<borderitem edge="e"   item="5187"/>
+		<borderitem edge="s"   item="5182"/>
+		<borderitem edge="w"   item="5189"/>
+		<borderitem edge="cnw" item="5192"/>
+		<borderitem edge="cne" item="5190"/>
+		<borderitem edge="csw" item="5183"/>
+		<borderitem edge="cse" item="5180"/>
+	</border>
+	
+	<border id="215"> -- striped marquee red white (horizontal) --
+		<borderitem edge="n"   item="5163"/>
+		<borderitem edge="e"   item="5157"/>
+		<borderitem edge="s"   item="5163"/>
+		<borderitem edge="w"   item="5166"/>
+		<borderitem edge="cnw" item="5160"/>
+		<borderitem edge="cne" item="5163"/>
+		<borderitem edge="csw" item="5160"/>
+		<borderitem edge="cse" item="5160"/>
+	</border>
+	
+	<border id="216"> -- striped marquee blue yellow (vertical) --
+		<borderitem edge="n"   item="5199"/>
+		<borderitem edge="e"   item="5194"/>
+		<borderitem edge="s"   item="5196"/>
+		<borderitem edge="w"   item="5202"/>
+		<borderitem edge="cnw" item="5204"/>
+		<borderitem edge="cne" item="5196"/>
+		<borderitem edge="csw" item="5199"/>
+		<borderitem edge="cse" item="5193"/>
+	</border>
+	
+	<border id="217"> -- striped marquee blue yellow (horizontal) --
+		<borderitem edge="n"   item="5173"/>
+		<borderitem edge="e"   item="5169"/>
+		<borderitem edge="s"   item="5172"/>
+		<borderitem edge="w"   item="5178"/>
+		<borderitem edge="cnw" item="5180"/>
+		<borderitem edge="cne" item="5171"/>
+		<borderitem edge="csw" item="5178"/>
+		<borderitem edge="cse" item="5169"/>
+	</border>
+	
+	<border id="218"> -- marquee green (vertical) --
+		<borderitem edge="n"   item="5224"/>
+		<borderitem edge="e"   item="5218"/>
+		<borderitem edge="s"   item="5220"/>
+		<borderitem edge="w"   item="5225"/>
+		<borderitem edge="cnw" item="5228"/>
+		<borderitem edge="cne" item="5220"/>
+		<borderitem edge="csw" item="5225"/>
+		<borderitem edge="cse" item="5217"/>
+	</border>
+	
+	<border id="219"> -- marquee green (horizontal) --
+		<borderitem edge="n"   item="5212"/>
+		<borderitem edge="e"   item="5206"/>
+		<borderitem edge="s"   item="5210"/>
+		<borderitem edge="w"   item="5214"/>
+		<borderitem edge="cnw" item="5216"/>
+		<borderitem edge="cne" item="5206"/>
+		<borderitem edge="csw" item="5214"/>
+		<borderitem edge="cse" item="5204"/>
+	</border>
+	
+	<border id="220"> -- marquee blue (vertical) --
+		<borderitem edge="n"   item="5247"/>
+		<borderitem edge="e"   item="5243"/>
+		<borderitem edge="s"   item="5245"/>
+		<borderitem edge="w"   item="5250"/>
+		<borderitem edge="cnw" item="5250"/>
+		<borderitem edge="cne" item="5244"/>
+		<borderitem edge="csw" item="5247"/>
+		<borderitem edge="cse" item="5241"/>
+	</border>
+	
+	<border id="221"> -- marquee blue (horizontal) --
+		<borderitem edge="n"   item="5235"/>
+		<borderitem edge="e"   item="5230"/>
+		<borderitem edge="s"   item="5235"/>
+		<borderitem edge="w"   item="5238"/>
+		<borderitem edge="cnw" item="5240"/>
+		<borderitem edge="cne" item="5231"/>
+		<borderitem edge="csw" item="5238"/>
+		<borderitem edge="cse" item="5228"/>
+	</border>
+	
+	<border id="222"> -- broken blue marble floor --
+		<borderitem edge="n"   item="4023"/>
+		<borderitem edge="e"   item="4028"/>
+		<borderitem edge="s"   item="4019"/>
+		<borderitem edge="w"   item="11408"/>
+		<borderitem edge="cnw" item="11415"/>
+		<borderitem edge="cne" item="427"/>
+		<borderitem edge="csw" item="395"/>
+		<borderitem edge="cse" item="11413"/>
+		<borderitem edge="dnw" item="451"/>
+		<borderitem edge="dne" item="479"/>
+		<borderitem edge="dsw" item="373"/>
+		<borderitem edge="dse" item="3771"/>
+	</border>
+	
+	<border id="223"> -- broken deepling marble floor --
+		<borderitem edge="n"   item="13467"/>
+		<borderitem edge="e"   item="13468"/>
+		<borderitem edge="s"   item="12726"/>
+		<borderitem edge="w"   item="13469"/>
+		<borderitem edge="cnw" item="10575"/>
+		<borderitem edge="cne" item="13477"/>
+		<borderitem edge="csw" item="12486"/>
+		<borderitem edge="cse" item="12485"/>
+		<borderitem edge="dnw" item="12483"/>
+		<borderitem edge="dne" item="13473"/>
+		<borderitem edge="dsw" item="13471"/>
+		<borderitem edge="dse" item="13470"/>
+	</border>
+	
+	<border id="224"> -- orange zao carpet --
+		<borderitem edge="n"   item="10253"/>
+		<borderitem edge="e"   item="11171"/>
+		<borderitem edge="s"   item="11169"/>
+		<borderitem edge="w"   item="11172"/>
+		<borderitem edge="cnw" item="11179"/>
+		<borderitem edge="cne" item="11180"/>
+		<borderitem edge="csw" item="11178"/>
+		<borderitem edge="cse" item="11177"/>
+		<borderitem edge="dnw" item="11175"/>
+		<borderitem edge="dne" item="11176"/>
+		<borderitem edge="dsw" item="9340"/>
+		<borderitem edge="dse" item="11173"/>
+	</border>
+	
+	<border id="225"> -- brown zao carpet --
+		<borderitem edge="n"   item="11221"/>
+		<borderitem edge="e"   item="11222"/>
+		<borderitem edge="s"   item="11181"/>
+		<borderitem edge="w"   item="11223"/>
+		<borderitem edge="cnw" item="10313"/>
+		<borderitem edge="cne" item="11231"/>
+		<borderitem edge="csw" item="11229"/>
+		<borderitem edge="cse" item="11228"/>
+		<borderitem edge="dnw" item="11226"/>
+		<borderitem edge="dne" item="11227"/>
+		<borderitem edge="dsw" item="10308"/>
+		<borderitem edge="dse" item="11224"/>
+	</border>
+	
+	<border id="226"> -- brown stone floor --
+		<borderitem edge="n"   item="23918"/>
+		<borderitem edge="e"   item="23919"/>
+		<borderitem edge="s"   item="23917"/>
+		<borderitem edge="w"   item="7031"/>
+		<borderitem edge="cse" item="21552"/>
+		<borderitem edge="cnw" item="23924"/>
+		<borderitem edge="csw" item="21553"/>
+		<borderitem edge="cne" item="23923"/>
+		<borderitem edge="dnw" item="23928"/>
+		<borderitem edge="dne" item="6233"/>
+		<borderitem edge="dse" item="23925"/>
+		<borderitem edge="dsw" item="21557"/>
+	</border>
+	
+	<border id="227"> -- broken brown stone floor --
+		<borderitem edge="n"   item="19267"/>
+		<borderitem edge="e"   item="21602"/>
+		<borderitem edge="s"   item="19266"/>
+		<borderitem edge="w"   item="21603"/>
+		<borderitem edge="dnw" item="21611"/>
+		<borderitem edge="dne" item="21610"/>
+		<borderitem edge="dse" item="21608"/>
+		<borderitem edge="dsw" item="19275"/>
+		<borderitem edge="cse" item="23973"/>
+		<borderitem edge="cnw" item="19273"/>
+		<borderitem edge="csw" item="21605"/>
+		<borderitem edge="cne" item="21606"/>
+	</border>
+	
+	<border id="228"> -- cut grass --
+		<borderitem edge="n"   item="24093"/>
+		<borderitem edge="e"   item="21725"/>
+		<borderitem edge="s"   item="21723"/>
+		<borderitem edge="w"   item="24095"/>
+		<borderitem edge="dnw" item="24103"/>
+		<borderitem edge="dne" item="21733"/>
+		<borderitem edge="dse" item="21731"/>
+		<borderitem edge="dsw" item="24101"/>
+		<borderitem edge="cse" item="21727"/>
+		<borderitem edge="cnw" item="24099"/>
+		<borderitem edge="csw" item="24097"/>
+		<borderitem edge="cne" item="24098"/>
+	</border>
+	
+	<border id="229"> -- stone path --
+		<borderitem edge="n"   item="25258"/>
+		<borderitem edge="e"   item="25259"/>
+		<borderitem edge="s"   item="25257"/>
+		<borderitem edge="w"   item="15458"/>
+		<borderitem edge="dnw" item="22612"/>
+		<borderitem edge="dne" item="22611"/>
+		<borderitem edge="dse" item="25265"/>
+		<borderitem edge="dsw" item="20276"/>
+		<borderitem edge="cse" item="22605"/>
+		<borderitem edge="cnw" item="22608"/>
+		<borderitem edge="csw" item="25262"/>
+		<borderitem edge="cne" item="25263"/>
+	</border>
+	
+	<border id="230"> -- flowery meadow --
+		<borderitem edge="n"   item="18014"/>
+		<borderitem edge="e"   item="25285"/>
+		<borderitem edge="s"   item="22627"/>
+		<borderitem edge="w"   item="25286"/>
+		<borderitem edge="dnw" item="25294"/>
+		<borderitem edge="dne" item="25293"/>
+		<borderitem edge="dse" item="25291"/>
+		<borderitem edge="dsw" item="25292"/>
+		<borderitem edge="cse" item="25287"/>
+		<borderitem edge="cnw" item="22634"/>
+		<borderitem edge="csw" item="25288"/>
+		<borderitem edge="cne" item="25289"/>
+	</border>
+
+	<border id="231"> -- plain cliff border --
+		<borderitem edge="s"   item="26980"/>
+		<borderitem edge="w"   item="26997"/>
+		<borderitem edge="n"   item="26996"/>
+		<borderitem edge="e"   item="26986"/>
+		<borderitem edge="cse" item="26992"/>
+		<borderitem edge="dse" item="27002"/>
+		<borderitem edge="dsw" item="27003"/>
+		<borderitem edge="dne" item="27004"/>
+		<borderitem edge="dnw" item="27005"/>
+	</border>
+	
+	<border id="232"> -- earth cliff border --
+		<borderitem edge="s"   item="27009"/>
+		<borderitem edge="w"   item="27025"/>
+		<borderitem edge="n"   item="27024"/>
+		<borderitem edge="e"   item="27015"/>
+		<borderitem edge="cse" item="27021"/>
+		<borderitem edge="dse" item="27030"/>
+		<borderitem edge="dsw" item="27031"/>
+		<borderitem edge="dne" item="27032"/>
+		<borderitem edge="dnw" item="27033"/>
+	</border>
+	
+	<border id="233"> -- overgrown cliff border --
+		<borderitem edge="s"   item="27037"/>
+		<borderitem edge="e"   item="27043"/>
+		<borderitem edge="n"   item="27052"/>
+		<borderitem edge="w"   item="27053"/>
+		<borderitem edge="cnw" item="27057"/>
+		<borderitem edge="cne" item="27056"/>
+		<borderitem edge="cse" item="27049"/>
+		<borderitem edge="csw" item="24399"/>
+		<borderitem edge="dse" item="27058"/>
+		<borderitem edge="dsw" item="27059"/>
+		<borderitem edge="dne" item="16939"/>
+		<borderitem edge="dnw" item="27061"/>
+	</border>
+	
+	<border id="234"> -- slate floor --
+		<borderitem edge="n"   item="25638"/>
+		<borderitem edge="e"   item="22983"/>
+		<borderitem edge="s"   item="28292"/>
+		<borderitem edge="w"   item="22984"/>
+		
+		<borderitem edge="dnw" item="25648"/>
+		<borderitem edge="dne" item="25647"/>
+		<borderitem edge="dse" item="25645"/>
+		<borderitem edge="dsw" item="28302"/>
+		
+		<borderitem edge="cse" item="22985"/>
+		<borderitem edge="cnw" item="25644"/>
+		<borderitem edge="csw" item="28298"/>
+		<borderitem edge="cne" item="25643"/>
+	</border>
+	
+	<border id="235"> -- tessellated floor --
+		<borderitem edge="n"   item="25671"/>
+		<borderitem edge="e"   item="23016"/>
+		<borderitem edge="s"   item="25670"/>
+		<borderitem edge="w"   item="28329"/>
+		<borderitem edge="dnw" item="28337"/>
+		<borderitem edge="dne" item="28336"/>
+		<borderitem edge="dse" item="28334"/>
+		<borderitem edge="dsw" item="28335"/>
+		<borderitem edge="cse" item="28330"/>
+		<borderitem edge="cnw" item="28333"/>
+		<borderitem edge="csw" item="25675"/>
+		<borderitem edge="cne" item="28332"/>
+	</border>
+
+	<border id="236"> -- ice floor --
+		<borderitem edge="n"   item="29011"/>
+		<borderitem edge="e"   item="29012"/>
+		<borderitem edge="s"   item="29010"/>
+		<borderitem edge="w"   item="29013"/>
+		<borderitem edge="dnw" item="29021"/>
+		<borderitem edge="dne" item="29020"/>
+		<borderitem edge="dse" item="29018"/>
+		<borderitem edge="dsw" item="29019"/>
+		<borderitem edge="cse" item="29014"/>
+		<borderitem edge="cnw" item="29017"/>
+		<borderitem edge="csw" item="29015"/>
+		<borderitem edge="cne" item="29016"/>
+	</border>
+
+	<border id="237"> -- frozen floor --
+		<borderitem edge="n"   item="29033"/>
+		<borderitem edge="e"   item="29034"/>
+		<borderitem edge="s"   item="29032"/>
+		<borderitem edge="w"   item="29035"/>
+		<borderitem edge="dnw" item="29043"/>
+		<borderitem edge="dne" item="29042"/>
+		<borderitem edge="dse" item="29040"/>
+		<borderitem edge="dsw" item="29041"/>
+		<borderitem edge="cse" item="29036"/>
+		<borderitem edge="cnw" item="29039"/>
+		<borderitem edge="csw" item="29037"/>
+		<borderitem edge="cne" item="29038"/>
+	</border>
+
+	<border id="238"> -- green stone floor --
+		<borderitem edge="n"   item="29055"/>
+		<borderitem edge="e"   item="29056"/>
+		<borderitem edge="s"   item="29054"/>
+		<borderitem edge="w"   item="29057"/>
+		<borderitem edge="dnw" item="29065"/>
+		<borderitem edge="dne" item="29064"/>
+		<borderitem edge="dse" item="29062"/>
+		<borderitem edge="dsw" item="29063"/>
+		<borderitem edge="cse" item="29058"/>
+		<borderitem edge="cnw" item="29061"/>
+		<borderitem edge="csw" item="29059"/>
+		<borderitem edge="cne" item="29060"/>
+	</border>
+	
+	<border id="239"> -- ornamented floor --
+		<borderitem edge="n"   item="29077"/>
+		<borderitem edge="e"   item="29078"/>
+		<borderitem edge="s"   item="29076"/>
+		<borderitem edge="w"   item="29079"/>
+		<borderitem edge="dnw" item="29087"/>
+		<borderitem edge="dne" item="29086"/>
+		<borderitem edge="dse" item="29084"/>
+		<borderitem edge="dsw" item="29085"/>
+		<borderitem edge="cse" item="29080"/>
+		<borderitem edge="cnw" item="29083"/>
+		<borderitem edge="csw" item="29081"/>
+		<borderitem edge="cne" item="29082"/>
+	</border>
+	
+	<border id="240"> -- reed floor --
+		<borderitem edge="n"   item="30707"/>
+		<borderitem edge="e"   item="30708"/>
+		<borderitem edge="s"   item="30706"/>
+		<borderitem edge="w"   item="25397"/>
+		<borderitem edge="dnw" item="28061"/>
+		<borderitem edge="dne" item="28060"/>
+		<borderitem edge="dse" item="30714"/>
+		<borderitem edge="dsw" item="30715"/>
+		<borderitem edge="cse" item="30710"/>
+		<borderitem edge="cnw" item="25401"/>
+		<borderitem edge="csw" item="30711"/>
+		<borderitem edge="cne" item="28056"/>
+	</border>
+	
+	<border id="241"> -- ancient paving floor --
+		<borderitem edge="n"   item="28069"/>
+		<borderitem edge="e"   item="30726"/>
+		<borderitem edge="s"   item="25412"/>
+		<borderitem edge="w"   item="30727"/>
+		<borderitem edge="dnw" item="30735"/>
+		<borderitem edge="dne" item="22766"/>
+		<borderitem edge="dse" item="30732"/>
+		<borderitem edge="dsw" item="28077"/>
+		<borderitem edge="cse" item="22760"/>
+		<borderitem edge="cnw" item="30731"/>
+		<borderitem edge="csw" item="30729"/>
+		<borderitem edge="cne" item="30730"/>
+	</border>
+
+	<border id="242"> -- earthy mountain border --
+		<borderitem edge="n"   item="32215"/>
+		<borderitem edge="e"   item="32208"/>
+		<borderitem edge="s"   item="32202"/>
+		<borderitem edge="w"   item="32216"/>
+		<borderitem edge="cse" item="32214"/>
+		<borderitem edge="dnw" item="32224"/>
+		<borderitem edge="dne" item="32223"/>
+		<borderitem edge="dsw" item="32222"/>
+		<borderitem edge="dse" item="32221"/>
+	</border>
+
+	<border id="243"> -- brown grass floor --
+		<borderitem edge="n"   item="32371"/>
+		<borderitem edge="e"   item="32372"/>
+		<borderitem edge="s"   item="32370"/>
+		<borderitem edge="w"   item="32373"/>
+		<borderitem edge="dnw" item="32381"/>
+		<borderitem edge="dne" item="32380"/>
+		<borderitem edge="dse" item="32378"/>
+		<borderitem edge="dsw" item="32379"/>
+		<borderitem edge="cse" item="32374"/>
+		<borderitem edge="cnw" item="32377"/>
+		<borderitem edge="csw" item="32375"/>
+		<borderitem edge="cne" item="32376"/>
+	</border>
+	
+	<border id="244"> -- brown rock soil floor --
+		<borderitem edge="n"   item="32400"/>
+		<borderitem edge="e"   item="32401"/>
+		<borderitem edge="s"   item="32399"/>
+		<borderitem edge="w"   item="32402"/>
+		<borderitem edge="dnw" item="32410"/>
+		<borderitem edge="dne" item="32409"/>
+		<borderitem edge="dse" item="32407"/>
+		<borderitem edge="dsw" item="32408"/>
+		<borderitem edge="cse" item="32403"/>
+		<borderitem edge="cnw" item="32406"/>
+		<borderitem edge="csw" item="32404"/>
+		<borderitem edge="cne" item="32405"/>
+	</border>
+	
+	<border id="245"> -- mosaic floor --
+		<borderitem edge="n"   item="32985"/>
+		<borderitem edge="e"   item="32986"/>
+		<borderitem edge="s"   item="32984"/>
+		<borderitem edge="w"   item="32987"/>
+		<borderitem edge="dnw" item="32991"/>
+		<borderitem edge="dne" item="30334"/>
+		<borderitem edge="dse" item="32988"/>
+		<borderitem edge="dsw" item="32989"/>
+	</border>
+	
+	<border id="246"> -- checked floor --
+		<borderitem edge="n"   item="33074"/>
+		<borderitem edge="e"   item="30419"/>
+		<borderitem edge="s"   item="33073"/>
+		<borderitem edge="w"   item="33076"/>
+		<borderitem edge="dnw" item="33079"/>
+		<borderitem edge="dne" item="33080"/>
+		<borderitem edge="dse" item="33077"/>
+		<borderitem edge="dsw" item="33078"/>
+		<borderitem edge="cse" item="30425"/>
+		<borderitem edge="cnw" item="33083"/>
+		<borderitem edge="csw" item="30426"/>
+		<borderitem edge="cne" item="30428"/>
+	</border>
+	
+	<border id="247"> -- small cobblestones floor --
+		<borderitem edge="n"   item="34847"/>
+		<borderitem edge="e"   item="34848"/>
+		<borderitem edge="s"   item="34846"/>
+		<borderitem edge="w"   item="34849"/>
+		<borderitem edge="dnw" item="32201"/>
+		<borderitem edge="dne" item="34856"/>
+		<borderitem edge="dse" item="34854"/>
+		<borderitem edge="dsw" item="34855"/>
+		<borderitem edge="cse" item="34850"/>
+		<borderitem edge="cnw" item="34853"/>
+		<borderitem edge="csw" item="34851"/>
+		<borderitem edge="cne" item="34852"/>
+	</border>
+	
+	<border id="248"> -- eldritch floor --
+		<borderitem edge="n"   item="30971"/>
+		<borderitem edge="e"   item="30972"/>
+		<borderitem edge="s"   item="36282"/>
+		<borderitem edge="w"   item="36285"/>
+		<borderitem edge="dnw" item="33637"/>
+		<borderitem edge="dne" item="33636"/>
+		<borderitem edge="dse" item="36290"/>
+		<borderitem edge="dsw" item="36291"/>
+		<borderitem edge="cse" item="30974"/>
+		<borderitem edge="cnw" item="36289"/>
+		<borderitem edge="csw" item="36287"/>
+		<borderitem edge="cne" item="33632"/>
+	</border>
+	
+	<border id="249"> -- hardened eldritch floor --
+		<borderitem edge="n"   item="36352"/>
+		<borderitem edge="e"   item="36353"/>
+		<borderitem edge="s"   item="33695"/>
+		<borderitem edge="w"   item="36354"/>
+		<borderitem edge="dnw" item="33706"/>
+		<borderitem edge="dne" item="33705"/>
+		<borderitem edge="dse" item="31047"/>
+		<borderitem edge="dsw" item="33704"/>
+		<borderitem edge="cse" item="31043"/>
+		<borderitem edge="cnw" item="36358"/>
+		<borderitem edge="csw" item="33700"/>
+		<borderitem edge="cne" item="36357"/>
+	</border>
+	
+	<border id="250"> -- burnt soil floor --
+		<borderitem edge="n"   item="38864"/>
+		<borderitem edge="e"   item="38865"/>
+		<borderitem edge="s"   item="38863"/>
+		<borderitem edge="w"   item="38866"/>
+		<borderitem edge="dnw" item="38874"/>
+		<borderitem edge="dne" item="38873"/>
+		<borderitem edge="dse" item="38871"/>
+		<borderitem edge="dsw" item="38872"/>
+		<borderitem edge="cse" item="38867"/>
+		<borderitem edge="cnw" item="38870"/>
+		<borderitem edge="csw" item="38868"/>
+		<borderitem edge="cne" item="38869"/>
+	</border>
+	
+	<border id="251"> -- stone floor10 floor --
+		<borderitem edge="n"   item="38077"/>
+		<borderitem edge="e"   item="32766"/>
+		<borderitem edge="s"   item="35420"/>
+		<borderitem edge="w"   item="38079"/>
+		<borderitem edge="dnw" item="38087"/>
+		<borderitem edge="dne" item="38086"/>
+		<borderitem edge="dse" item="35428"/>
+		<borderitem edge="dsw" item="35429"/>
+		<borderitem edge="cse" item="38080"/>
+		<borderitem edge="cnw" item="38083"/>
+		<borderitem edge="csw" item="38081"/>
+		<borderitem edge="cne" item="35426"/>
+	</border>
+	
+	<border id="252"> -- stone floor11 floor --
+		<borderitem edge="n"   item="36289"/>
+		<borderitem edge="e"   item="36290"/>
+		<borderitem edge="s"   item="38944"/>
+		<borderitem edge="w"   item="36291"/>
+		<borderitem edge="dnw" item="38955"/>
+		<borderitem edge="dne" item="38954"/>
+		<borderitem edge="dse" item="38952"/>
+		<borderitem edge="dsw" item="38953"/>
+		<borderitem edge="cse" item="38948"/>
+		<borderitem edge="cnw" item="38951"/>
+		<borderitem edge="csw" item="38949"/>
+		<borderitem edge="cne" item="38950"/>
+	</border>
+	
+	<border id="253"> -- burnt soil2 floor --
+		<borderitem edge="n"   item="38992"/>
+		<borderitem edge="e"   item="38993"/>
+		<borderitem edge="s"   item="38991"/>
+		<borderitem edge="w"   item="38994"/>
+		<borderitem edge="dnw" item="39002"/>
+		<borderitem edge="dne" item="36345"/>
+		<borderitem edge="dse" item="38999"/>
+		<borderitem edge="dsw" item="36344"/>
+		<borderitem edge="cse" item="38995"/>
+		<borderitem edge="cnw" item="38998"/>
+		<borderitem edge="csw" item="38996"/>
+		<borderitem edge="cne" item="38997"/>
+	</border>
+
+	<!-- News 13.10+ -->
+	
+	<border id="254"> -- flooded floor --
+		<borderitem edge="n"   item="36043"/>
+		<borderitem edge="e"   item="36044"/>
+		<borderitem edge="s"   item="36042"/>
+		<borderitem edge="w"   item="36045"/>
+		<borderitem edge="cnw" item="36052"/>
+		<borderitem edge="cne" item="36053"/>
+		<borderitem edge="csw" item="36051"/>
+		<borderitem edge="cse" item="36050"/>
+		<borderitem edge="dnw" item="36048"/>
+		<borderitem edge="dne" item="36049"/>
+		<borderitem edge="dsw" item="36047"/>
+		<borderitem edge="dse" item="36046"/>
+	</border>
+
+	<border id="255"> -- flooded floor2 --
+		<borderitem edge="n"   item="36031"/>
+		<borderitem edge="e"   item="36032"/>
+		<borderitem edge="s"   item="36030"/>
+		<borderitem edge="w"   item="36033"/>
+		<borderitem edge="cnw" item="36040"/>
+		<borderitem edge="cne" item="36041"/>
+		<borderitem edge="csw" item="36039"/>
+		<borderitem edge="cse" item="36038"/>
+		<borderitem edge="dnw" item="36036"/>
+		<borderitem edge="dne" item="36037"/>
+		<borderitem edge="dsw" item="36035"/>
+		<borderitem edge="dse" item="36034"/>
+	</border>
+
+	<border id="256"> -- shallow water1 sand --
+		<borderitem edge="s"   item="32736"/>
+		<borderitem edge="w"   item="35391"/>
+		<borderitem edge="n"   item="32734"/>
+		<borderitem edge="e"   item="30081"/>
+		<borderitem edge="dnw" item="35397"/>
+		<borderitem edge="dne" item="32740"/>
+		<borderitem edge="dse" item="35394"/>
+		<borderitem edge="dsw" item="32739"/>
+		<borderitem edge="cse" item="35398"/>
+		<borderitem edge="cnw" item="35401"/>
+		<borderitem edge="csw" item="35399"/>
+		<borderitem edge="cne" item="32744"/>
+	</border>
+
+	<border id="257"> -- shallow water2 none --
+		<borderitem edge="s"   item="35404"/>
+		<borderitem edge="w"   item="35405"/>
+		<borderitem edge="n"   item="35402"/>
+		<borderitem edge="e"   item="35403"/>
+		<borderitem edge="dnw" item="35406"/>
+		<borderitem edge="dne" item="32751"/>
+		<borderitem edge="dse" item="35409"/>
+		<borderitem edge="dsw" item="35408"/>
+		<borderitem edge="cse" item="32757"/>
+		<borderitem edge="cnw" item="35410"/>
+		<borderitem edge="csw" item="35412"/>
+		<borderitem edge="cne" item="35411"/>
+	</border>
+
+	<border id="258"> -- shallow water3 water --
+		<borderitem edge="n"   item="33017"/>
+		<borderitem edge="e"   item="30364"/>
+		<borderitem edge="s"   item="35675"/>
+		<borderitem edge="w"   item="33018"/>
+		<borderitem edge="dnw" item="33028"/>
+		<borderitem edge="dne" item="35683"/>
+		<borderitem edge="dse" item="35681"/>
+		<borderitem edge="dsw" item="35682"/>
+		<borderitem edge="cse" item="35677"/>
+		<borderitem edge="cnw" item="33024"/>
+		<borderitem edge="csw" item="33022"/>
+		<borderitem edge="cne" item="35679"/>
+	</border>
+
+	<border id="259"> -- red mountain -- 
+		<borderitem edge="n" item="1743"/> 
+        <borderitem edge="e" item="4747"/> 
+		<borderitem edge="s" item="4748"/> 
+		<borderitem edge="w" item="1271"/> 
+		<borderitem edge="cnw" item="2482"/> 
+		<borderitem edge="cne" item="1034"/> 
+		<borderitem edge="csw" item="1748"/> 
+		<borderitem edge="cse" item="185"/> 
+		<borderitem edge="dnw" item="4429"/> 
+		<borderitem edge="dne" item="4431"/> 
+		<borderitem edge="dsw" item="4430"/> 
+		<borderitem edge="dse" item="4432"/> 
+	</border>
+	
+	<border id="260" group="1"> -- stone border --
+		<borderitem edge="n"   item="290"/>
+		<borderitem edge="e"   item="291"/>
+		<borderitem edge="s"   item="292"/>
+		<borderitem edge="w"   item="295"/>
+		<borderitem edge="cnw" item="296"/>
+		<borderitem edge="cne" item="297"/>
+		<borderitem edge="csw" item="298"/>
+		<borderitem edge="cse" item="299"/>
+		<borderitem edge="dnw" item="300"/>
+		<borderitem edge="dne" item="301"/>
+		<borderitem edge="dsw" item="302"/>
+		<borderitem edge="dse" item="303"/>
+	</border>
+
+	<!-- <border id="144">	mud sand old -->
+		<!-- <borderitem edge="n"   item="10099"/> -->
+		<!-- <borderitem edge="e"   item="10100"/> -->
+		<!-- <borderitem edge="s"   item="9183"/> -->
+		<!-- <borderitem edge="w"   item="9184"/> -->
+		<!-- <borderitem edge="cnw" item="9185"/> -->
+		<!-- <borderitem edge="cne" item="9186"/> -->
+		<!-- <borderitem edge="csw" item="10105"/> -->
+		<!-- <borderitem edge="cse" item="643"/> -->
+		<!-- <borderitem edge="dnw" item="9189"/> -->
+		<!-- <borderitem edge="dne" item="9190"/> -->
+		<!-- <borderitem edge="dsw" item="10109"/> -->
+		<!-- <borderitem edge="dse" item="10110"/> -->
+	<!-- </border> -->
+
+	<border id="144"> -- mud sand new --
+		<borderitem edge="n"   item="9319"/>
+		<borderitem edge="e"   item="10161"/>
+		<borderitem edge="s"   item="10162"/>
+		<borderitem edge="w"   item="10163"/>
+		<borderitem edge="cnw" item="9249"/>
+		<borderitem edge="cne" item="10164"/>
+		<borderitem edge="csw" item="9248"/>
+		<borderitem edge="cse" item="9247"/>
+		<borderitem edge="dnw" item="8337"/>
+		<borderitem edge="dne" item="9250"/>
+		<borderitem edge="dsw" item="9252"/>
+		<borderitem edge="dse" item="10169"/>
+	</border>
+
+	<border id="261"> -- glistening stone floor --
+		<borderitem edge="n"   item="20402"/>
+		<borderitem edge="e"   item="22774"/>
+		<borderitem edge="s"   item="22772"/>
+		<borderitem edge="w"   item="22775"/>
+		<borderitem edge="cnw" item="25435"/>
+		<borderitem edge="cne" item="25434"/>
+		<borderitem edge="csw" item="25433"/>
+		<borderitem edge="cse" item="22776"/>
+		<borderitem edge="dnw" item="22783"/>
+		<borderitem edge="dne" item="20411"/>
+		<borderitem edge="dsw" item="22781"/>
+		<borderitem edge="dse" item="18128"/>
+	</border>
+
+	<border id="262"> -- marapur 1 --
+		<borderitem edge="n"   item="38145"/>
+		<borderitem edge="e"   item="38148"/>
+		<borderitem edge="s"   item="38147"/>
+		<borderitem edge="w"   item="38146"/>
+		<borderitem edge="cnw" item="35496"/>
+		<borderitem edge="cne" item="32839"/>
+		<borderitem edge="csw" item="35494"/>
+		<borderitem edge="cse" item="38149"/>
+		<borderitem edge="dnw" item="38156"/>
+		<borderitem edge="dne" item="38155"/>
+		<borderitem edge="dsw" item="38154"/>
+		<borderitem edge="dse" item="38153"/>
+	</border>
+
+	<border id="263"> -- marapur 2 --
+		<borderitem edge="n"   item="38726"/>
+		<borderitem edge="e"   item="36071"/>
+		<borderitem edge="s"   item="38724"/>
+		<borderitem edge="w"   item="36069"/>
+		<borderitem edge="cnw" item="36079"/>
+		<borderitem edge="cne" item="38734"/>
+		<borderitem edge="csw" item="38733"/>
+		<borderitem edge="cse" item="36076"/>
+		<borderitem edge="dnw" item="38731"/>
+		<borderitem edge="dne" item="38730"/>
+		<borderitem edge="dsw" item="38729"/>
+		<borderitem edge="dse" item="36072"/>
+	</border>
+
+	<border id="264"> -- marapur 3 --
+		<borderitem edge="n"   item="38388"/>
+		<borderitem edge="e"   item="38390"/>
+		<borderitem edge="s"   item="38387"/>
+		<borderitem edge="w"   item="38389"/>
+		<borderitem edge="cnw" item="38391"/>
+		<borderitem edge="cne" item="38392"/>
+		<borderitem edge="csw" item="38393"/>
+		<borderitem edge="cse" item="38394"/>
+		<borderitem edge="dnw" item="38395"/>
+		<borderitem edge="dne" item="38396"/>
+		<borderitem edge="dsw" item="38397"/>
+		<borderitem edge="dse" item="38398"/>
+	</border>
+
+	<border id="265"> -- flooded grass --
+		<borderitem edge="n"      item="38163"/>
+		<borderitem edge="e"      item="32853"/>
+		<borderitem edge="s"      item="35506"/>
+		<borderitem edge="w"      item="35508"/>
+		<borderitem edge="cnw"    item="38166"/>
+		<borderitem edge="cne"    item="35511"/>
+		<borderitem edge="cse"    item="30201"/>
+		<borderitem edge="csw"    item="38168"/>
+		<borderitem edge="dnw"    item="38170"/>
+		<borderitem edge="dne"    item="35515"/>
+		<borderitem edge="dse"    item="38173"/>
+		<borderitem edge="dsw"    item="35516"/>
+	</border>
+
+	<border id="266"> -- lianas --
+		<borderitem edge="n"   item="38694"/>
+		<borderitem edge="e"   item="36039"/>
+		<borderitem edge="s"   item="36037"/>
+		<borderitem edge="w"   item="36036"/>
+		<borderitem edge="cnw" item="38698"/>
+		<borderitem edge="cne" item="36043"/>
+		<borderitem edge="csw" item="36040"/>
+		<borderitem edge="cse" item="38697"/>
+		<borderitem edge="dnw" item="36046"/>
+		<borderitem edge="dne" item="36037"/>
+		<borderitem edge="dsw" item="38700"/>
+		<borderitem edge="dse" item="38701"/>
+	</border>
+
+	<border id="267"> -- star leaves 1 --
+		<borderitem edge="n"   	item="38278"/>
+		<borderitem edge="e"	item="38280"/>
+		<borderitem edge="s"   	item="38277"/>
+		<borderitem edge="w"   	item="38279"/>
+		<borderitem edge="cnw" 	item="38281"/>
+		<borderitem edge="cne" 	item="38282"/>
+		<borderitem edge="cse" 	item="38284"/>
+		<borderitem edge="csw" 	item="38283"/>
+		<borderitem edge="dnw" 	item="38285"/>
+		<borderitem edge="dne" 	item="38286"/>
+		<borderitem edge="dse" 	item="38288"/>
+		<borderitem edge="dsw" 	item="38287"/>
+	</border>
+
+	<border id="268"> -- star leaves 2 --
+		<borderitem edge="n"   	item="38295"/>
+		<borderitem edge="e"   	item="38297"/>
+		<borderitem edge="s"   	item="38289"/>
+		<borderitem edge="w"   	item="38296"/>
+		<borderitem edge="cnw" 	item="38298"/>
+		<borderitem edge="cne" 	item="38299"/>
+		<borderitem edge="cse" 	item="38300"/>
+		<borderitem edge="csw" 	item="38301"/>
+		<borderitem edge="dnw" 	item="38302"/>
+		<borderitem edge="dne" 	item="38303"/>
+		<borderitem edge="dse" 	item="38304"/>
+		<borderitem edge="dsw" 	item="38305"/>
+	</border>
+
+	<border id="269"> -- marapur 1 sand --
+		<borderitem edge="n"   item="38662"/>
+		<borderitem edge="e"   item="38664"/>
+		<borderitem edge="s"   item="36007"/>
+		<borderitem edge="w"   item="36010"/>
+		<borderitem edge="dne" item="38669"/>
+		<borderitem edge="dnw" item="38670"/>
+		<borderitem edge="dsw" item="38668"/>
+		<borderitem edge="dse" item="36011"/>
+		<borderitem edge="csw" item="36016"/>
+		<borderitem edge="cne" item="38673"/>
+		<borderitem edge="cse" item="38671"/>
+		<borderitem edge="cnw" item="38674"/>
+	</border>
+
+	<border id="270"> -- unknow maya --
+		<borderitem edge="n"   	item="44511"/>
+		<borderitem edge="e"	item="44514"/>
+		<borderitem edge="s"   	item="44506"/>
+		<borderitem edge="w"   	item="44503"/>
+		<borderitem edge="cnw" 	item="44512"/>
+		<borderitem edge="cne" 	item="44513"/>
+		<borderitem edge="cse" 	item="44508"/>
+		<borderitem edge="csw" 	item="44507"/>
+		<borderitem edge="dnw" 	item="44509"/>
+		<borderitem edge="dne" 	item="44510"/>
+		<borderitem edge="dse" 	item="44505"/>
+		<borderitem edge="dsw" 	item="44504"/>
+	</border>
+
+	<border id="271"> -- stone floor10 floor NEW --
+		<borderitem edge="n"   item="38089"/>
+		<borderitem edge="e"   item="27466"/>
+		<borderitem edge="s"   item="38088"/>
+		<borderitem edge="w"   item="35435"/>
+		<borderitem edge="dnw" item="38099"/>
+		<borderitem edge="dne" item="32786"/>
+		<borderitem edge="dse" item="38096"/>
+		<borderitem edge="dsw" item="38097"/>
+		<borderitem edge="cse" item="35436"/>
+		<borderitem edge="cnw" item="38095"/>
+		<borderitem edge="csw" item="38093"/>
+		<borderitem edge="cne" item="32782"/>
+	</border>
+
+	<border id="272"> -- stone floor10 floor NEW 2 --
+		<borderitem edge="n"   item="38916"/>
+		<borderitem edge="e"   item="38917"/>
+		<borderitem edge="s"   item="38915"/>
+		<borderitem edge="w"   item="38918"/>
+		<borderitem edge="dnw" item="38926"/>
+		<borderitem edge="dne" item="38925"/>
+		<borderitem edge="dse" item="38923"/>
+		<borderitem edge="dsw" item="38924"/>
+		<borderitem edge="cse" item="38919"/>
+		<borderitem edge="cnw" item="38922"/>
+		<borderitem edge="csw" item="38920"/>
+		<borderitem edge="cne" item="38921"/>
+	</border>
+
+	<border id="273"> -- stone floor10 floor dark NEW --
+		<borderitem edge="n"   item="38957"/>
+		<borderitem edge="e"   item="38958"/>
+		<borderitem edge="s"   item="38956"/>
+		<borderitem edge="w"   item="38959"/>
+		<borderitem edge="dnw" item="38967"/>
+		<borderitem edge="dne" item="38966"/>
+		<borderitem edge="dse" item="38964"/>
+		<borderitem edge="dsw" item="38965"/>
+		<borderitem edge="cse" item="38960"/>
+		<borderitem edge="cnw" item="38963"/>
+		<borderitem edge="csw" item="38961"/>
+		<borderitem edge="cne" item="38962"/>
+	</border>
+
+	<border id="274"> -- stone floor10 floor dark NEW 2 --
+		<borderitem edge="n"   item="38969"/>
+		<borderitem edge="e"   item="38970"/>
+		<borderitem edge="s"   item="38968"/>
+		<borderitem edge="w"   item="38971"/>
+		<borderitem edge="dnw" item="38979"/>
+		<borderitem edge="dne" item="38978"/>
+		<borderitem edge="dse" item="38976"/>
+		<borderitem edge="dsw" item="38977"/>
+		<borderitem edge="cse" item="38972"/>
+		<borderitem edge="cnw" item="38975"/>
+		<borderitem edge="csw" item="38973"/>
+		<borderitem edge="cne" item="38974"/>
+	</border>
+
+	<border id="275"> -- marapur sea --
+		<borderitem edge="n"   item="33704"/>
+		<borderitem edge="e"   item="33705"/>
+		<borderitem edge="s"   item="33706"/>
+		<borderitem edge="w"   item="39019"/>
+		<borderitem edge="dnw" item="39020"/>
+		<borderitem edge="dne" item="39021"/>
+		<borderitem edge="dse" item="39023"/>
+		<borderitem edge="dsw" item="39022"/>
+		<borderitem edge="cse" item="39027"/>
+		<borderitem edge="cnw" item="39024"/>
+		<borderitem edge="csw" item="39026"/>
+		<borderitem edge="cne" item="39025"/>
+	</border>
+
+	<border id="276"> -- Broken stone tile2 --	
+		<borderitem edge="n"   item="587"/>
+		<borderitem edge="w"   item="581"/>
+		<borderitem edge="e"   item="580"/>
+		<borderitem edge="s"   item="574"/>
+		<borderitem edge="cnw" item="588"/>
+		<borderitem edge="cne" item="582"/>
+		<borderitem edge="cse" item="576"/>
+		<borderitem edge="csw" item="579"/>
+		<borderitem edge="dnw" item="584"/>
+		<borderitem edge="dne" item="583"/>
+		<borderitem edge="dse" item="577"/>
+		<borderitem edge="dsw" item="578"/>
+	</border>
+
+	<border id="277"> -- Broken stone tile3 --	
+		<borderitem edge="n"   item="587"/>
+		<borderitem edge="w"   item="581"/>
+		<borderitem edge="e"   item="580"/>
+		<borderitem edge="s"   item="574"/>
+		<borderitem edge="cnw" item="585"/>
+		<borderitem edge="cne" item="586"/>
+		<borderitem edge="cse" item="573"/>
+		<borderitem edge="csw" item="575"/>
+		<borderitem edge="dnw" item="584"/>
+		<borderitem edge="dne" item="583"/>
+		<borderitem edge="dse" item="577"/>
+		<borderitem edge="dsw" item="578"/>
+	</border>
+
+	<border id="278"> -- ornamented floor1
+		<borderitem edge="n"      item="527"/>
+		<borderitem edge="e"      item="523"/>
+		<borderitem edge="s"      item="521"/>
+		<borderitem edge="w"      item="525"/>
+		<borderitem edge="cnw"    item="528"/>
+		<borderitem edge="cne"    item="526"/>
+		<borderitem edge="cse"    item="520"/>
+		<borderitem edge="csw"    item="522"/>
+	</border>
+
+	<border id="279"> -- ornamented floor2
+		<borderitem edge="n"      item="545"/>
+		<borderitem edge="e"      item="542"/>
+		<borderitem edge="s"      item="541"/>
+		<borderitem edge="w"      item="544"/>
+		<borderitem edge="cnw"    item="540"/>
+		<borderitem edge="cne"    item="539"/>
+		<borderitem edge="cse"    item="537"/>
+		<borderitem edge="csw"    item="538"/>
+	</border>
+
+	<border id="280"> -- red roof horizontal --
+		<borderitem edge="n"   item="8637"/>
+		<borderitem edge="w"   item="7812"/>
+		<borderitem edge="s"   item="7806"/>
+		<borderitem edge="e"   item="8639"/>
+		<borderitem edge="cnw" item="7810"/>
+		<borderitem edge="cne" item="731"/>
+		<borderitem edge="csw" item="7807"/>
+		<borderitem edge="cse" item="8633"/>
+		<borderitem edge="dnw" item="7816"/>
+		<borderitem edge="dne" item="8643"/>
+		<borderitem edge="dsw" item="8642"/>
+		<borderitem edge="dse" item="7813"/>
+	</border>
+	
+	<border id="281"> -- red roof vertical --
+		<borderitem edge="n"   item="8625"/>
+		<borderitem edge="w"   item="8628"/>
+		<borderitem edge="s"   item="7794"/>
+		<borderitem edge="e"   item="7799"/>
+		<borderitem edge="cnw" item="7798"/>
+		<borderitem edge="cne" item="8624"/>
+		<borderitem edge="csw" item="7795"/>
+		<borderitem edge="cse" item="7793"/>
+		<borderitem edge="dnw" item="8632"/>
+		<borderitem edge="dne" item="7803"/>
+		<borderitem edge="dsw" item="721"/>
+		<borderitem edge="dse" item="8629"/>
+	</border>
+
+	<border id="282"> -- lava walk3 --
+		<borderitem edge="n"   item="14100"/>
+		<borderitem edge="w"   item="9600"/>
+		<borderitem edge="s"   item="14102"/>
+		<borderitem edge="e"   item="14101"/>
+		<borderitem edge="cnw" item="10097"/>
+		<borderitem edge="cne" item="3993"/>
+		<borderitem edge="csw" item="10068"/>
+		<borderitem edge="cse" item="14104"/>
+		<borderitem edge="dnw" item="14110"/>
+		<borderitem edge="dne" item="12032"/>
+		<borderitem edge="dsw" item="14109"/>
+		<borderitem edge="dse" item="10204"/>
+	</border>
+
+	<border id="283"> -- krailos border --
+		<borderitem edge="n"   item="22398"/>
+		<borderitem edge="e"   item="20075"/>
+		<borderitem edge="s"   item="22408"/>
+		<borderitem edge="w"   item="17785"/>
+		<borderitem edge="cnw" item="20066"/>
+		<borderitem edge="cne" item="20067"/>
+		<borderitem edge="csw" item="20068"/>
+		<borderitem edge="cse" item="22403"/>
+		<borderitem edge="dnw" item="22404"/>
+		<borderitem edge="dne" item="17791"/>
+		<borderitem edge="dsw" item="20072"/>
+		<borderitem edge="dse" item="22407"/>
+	</border>
+
+	<border id="284">	-- krailos border --
+		<borderitem edge="n"	item="20040"/>
+		<borderitem edge="e"	item="20051"/>
+		<borderitem edge="s"	item="17770"/>
+		<borderitem edge="w"	item="20041"/>
+		<borderitem edge="cnw"	item="17762"/>
+		<borderitem edge="cne"	item="22377"/>
+		<borderitem edge="cse"	item="20045"/>
+		<borderitem edge="csw"	item="22378"/>
+		<borderitem edge="dnw"	item="20046"/>
+		<borderitem edge="dne"	item="22381"/>
+		<borderitem edge="dse"	item="22383"/>
+		<borderitem edge="dsw"	item="22382"/>
+	</border>
+
+	<border id="285">	-- ice snow stone border --
+		<borderitem edge="n"	item="6675"/>
+		<borderitem edge="e"	item="4727"/>
+		<borderitem edge="s"	item="4717"/>
+		<borderitem edge="w"	item="6676"/>
+		<borderitem edge="cnw"	item="6682"/>
+		<borderitem edge="cne"	item="6681"/>
+		<borderitem edge="cse"	item="4733"/>
+		<borderitem edge="csw"	item="6680"/>
+		<borderitem edge="dnw"	item="6678"/>
+		<borderitem edge="dne"	item="6679"/>
+		<borderitem edge="dse"	item="4715"/>
+		<borderitem edge="dsw"	item="6677"/>
+	</border>
+
+	<border id="286">	-- grey black new ground --
+		<borderitem edge="n"	item="40351"/>
+		<borderitem edge="e"	item="40326"/>
+		<borderitem edge="s"	item="40337"/>
+		<borderitem edge="w"	item="40353"/>
+		<borderitem edge="cnw"	item="37065"/>
+		<borderitem edge="cne"	item="37700"/>
+		<borderitem edge="cse"	item="40328"/>
+		<borderitem edge="csw"	item="40329"/>
+		<borderitem edge="dnw"	item="37169"/>
+		<borderitem edge="dne"	item="37168"/>
+		<borderitem edge="dse"	item="40345"/>
+		<borderitem edge="dsw"	item="40359"/>
+	</border>
+
+	<border id="287">	-- podizilla --
+		<borderitem edge="n"	item="45478"/>
+		<borderitem edge="e"	item="45479"/>
+		<borderitem edge="s"	item="45477"/>
+		<borderitem edge="w"	item="45480"/>
+		<borderitem edge="cnw"	item="37341"/>
+		<borderitem edge="cne"	item="40492"/>
+		<borderitem edge="cse"	item="45481"/>
+		<borderitem edge="csw"	item="37339"/>
+		<borderitem edge="dnw"	item="45488"/>
+		<borderitem edge="dne"	item="45487"/>
+		<borderitem edge="dse"	item="40494"/>
+		<borderitem edge="dsw"	item="40495"/>
+	</border>
+
+	<border id="288">	-- oskayt black --
+		<borderitem edge="n"	item="40208"/>
+		<borderitem edge="e"	item="40210"/>
+		<borderitem edge="s"	item="40204"/>
+		<borderitem edge="w"	item="40214"/>
+		<borderitem edge="cnw"	item="40222"/>
+		<borderitem edge="cne"	item="40220"/>
+		<borderitem edge="cse"	item="40216"/>
+		<borderitem edge="csw"	item="40218"/>
+		<borderitem edge="dnw"	item="40229"/>
+		<borderitem edge="dne"	item="40228"/>
+		<borderitem edge="dse"	item="40223"/>
+		<borderitem edge="dsw"	item="40225"/>
+	</border>
+
+	<border id="289">	-- azillon --
+		<borderitem edge="n"	item="39327"/>
+		<borderitem edge="e"	item="49350"/>
+		<borderitem edge="s"	item="39326"/>
+		<borderitem edge="w"	item="44360"/>
+		<borderitem edge="cnw"	item="44364"/>
+		<borderitem edge="cne"	item="49354"/>
+		<borderitem edge="cse"	item="44361"/>
+		<borderitem edge="csw"	item="44362"/>
+		<borderitem edge="dnw"	item="49359"/>
+		<borderitem edge="dne"	item="49358"/>
+		<borderitem edge="dse"	item="44365"/>
+		<borderitem edge="dsw"	item="49357"/>
+	</border>
+
+	<border id="290">	-- podizilla mountain --
+		<borderitem edge="n"	item="40433"/>
+		<borderitem edge="e"	item="45374"/>
+		<borderitem edge="s"	item="45359"/>
+		<borderitem edge="w"	item="45425"/>
+		<borderitem edge="cnw"	item="45429"/>
+		<borderitem edge="cne"	item="45428"/>
+		<borderitem edge="cse"	item="45426"/>
+		<borderitem edge="csw"	item="45427"/>
+		<borderitem edge="dnw"	item="45433"/>
+		<borderitem edge="dne"	item="45432"/>
+		<borderitem edge="dse"	item="45430"/>
+		<borderitem edge="dsw"	item="45431"/>
+	</border>
+
+	<border id="291">	-- candia mountain --
+		<borderitem edge="n"	item="40177"/>
+		<borderitem edge="e"	item="45141"/>
+		<borderitem edge="s"	item="45135"/>
+		<borderitem edge="w"	item="45167"/>
+		<borderitem edge="cnw"	item="45171"/>
+		<borderitem edge="cne"	item="45170"/>
+		<borderitem edge="cse"	item="45172"/>
+		<borderitem edge="csw"	item="40178"/>
+		<borderitem edge="dnw"	item="45166"/>
+		<borderitem edge="dne"	item="45174"/>
+		<borderitem edge="dse"	item="40184"/>
+		<borderitem edge="dsw"	item="45173"/>
+	</border>	
+
+	<border id="292">	-- oramond pavement 3 --
+		<borderitem edge="n"	item="41645"/>
+		<borderitem edge="e"	item="46637"/>
+		<borderitem edge="s"	item="46635"/>
+		<borderitem edge="w"	item="41647"/>
+		<borderitem edge="cnw"	item="46645"/>
+		<borderitem edge="cne"	item="46646"/>
+		<borderitem edge="cse"	item="41652"/>
+		<borderitem edge="csw"	item="41653"/>		
+		<borderitem edge="dnw"	item="46641"/>
+		<borderitem edge="dne"	item="46642"/>
+		<borderitem edge="dse"	item="46639"/>
+		<borderitem edge="dsw"	item="46640"/>
+	</border>
+
+	<border id="293">	-- rotten blood grass --
+		<borderitem edge="n"	item="42985"/>
+		<borderitem edge="e"	item="42986"/>
+		<borderitem edge="s"	item="37942"/>
+		<borderitem edge="w"	item="42987"/>	
+		<borderitem edge="cnw"	item="42991"/>
+		<borderitem edge="cne"	item="35292"/>
+		<borderitem edge="cse"	item="42988"/>
+		<borderitem edge="csw"	item="42989"/>	
+		<borderitem edge="dnw"	item="37953"/>
+		<borderitem edge="dne"	item="37952"/>
+		<borderitem edge="dse"	item="37950"/>
+		<borderitem edge="dsw"	item="42993"/>
+	</border>
+
+	<border id="294">	-- rotten blood pavement --
+		<borderitem edge="n"	item="42669"/>
+		<borderitem edge="e"	item="42670"/>
+		<borderitem edge="s"	item="42668"/>
+		<borderitem edge="w"	item="42671"/>
+		<borderitem edge="cnw"	item="42675"/>
+		<borderitem edge="cne"	item="42674"/>
+		<borderitem edge="cse"	item="42672"/>
+		<borderitem edge="csw"	item="42673"/>
+		<borderitem edge="dnw"	item="42679"/>
+		<borderitem edge="dne"	item="42678"/>
+		<borderitem edge="dse"	item="42676"/>
+		<borderitem edge="dsw"	item="42677"/>
+	</border>
+
+	<border id="295">	-- rotten blood mountain --
+		<borderitem edge="n"	item="42893"/>
+		<borderitem edge="e"	item="42888"/>
+		<borderitem edge="s"	item="42881"/>
+		<borderitem edge="w"	item="42894"/>
+		<borderitem edge="cnw"	item="42898"/>
+		<borderitem edge="cne"	item="42897"/>
+		<borderitem edge="cse"	item="42892"/>
+		<borderitem edge="csw"	item="42896"/>
+		<borderitem edge="dnw"	item="42902"/>
+		<borderitem edge="dne"	item="42901"/>
+		<borderitem edge="dse"	item="42899"/>
+		<borderitem edge="dsw"	item="42900"/>
+	</border>
+
+	<border id="296"> -- oskayt pavement --
+		<borderitem edge="n"   item="42773"/>
+		<borderitem edge="e"   item="42774"/>
+		<borderitem edge="s"   item="42772"/>
+		<borderitem edge="w"   item="42775"/>
+		<borderitem edge="cnw" item="42779"/>
+		<borderitem edge="cne" item="42778"/>
+		<borderitem edge="csw" item="42777"/>
+		<borderitem edge="cse" item="42776"/>
+		<borderitem edge="dnw" item="42783"/>
+		<borderitem edge="dne" item="42782"/>
+		<borderitem edge="dsw" item="42781"/>
+		<borderitem edge="dse" item="42780"/>
+	</border>
+
+	<border id="297"> -- oskayt pavement2 --
+		<borderitem edge="n"   item="42802"/>
+		<borderitem edge="e"   item="42804"/>
+		<borderitem edge="s"   item="42800"/>
+		<borderitem edge="w"   item="42806"/>
+		<borderitem edge="cnw" item="42811"/>
+		<borderitem edge="cne" item="42810"/>
+		<borderitem edge="csw" item="42809"/>
+		<borderitem edge="cse" item="42808"/>
+		<borderitem edge="dnw" item="42815"/>
+		<borderitem edge="dne" item="42814"/>
+		<borderitem edge="dsw" item="42813"/>
+		<borderitem edge="dse" item="42812"/>
+	</border>
+
+	<border id="298"> -- book pavement --
+		<borderitem edge="n"   item="50823"/>
+		<borderitem edge="e"   item="50825"/>
+		<borderitem edge="s"   item="50821"/>
+		<borderitem edge="w"   item="40846"/>
+		<borderitem edge="cnw" item="50832"/>
+		<borderitem edge="cne" item="40849"/>
+		<borderitem edge="csw" item="50830"/>
+		<borderitem edge="cse" item="50829"/>
+		<borderitem edge="dnw" item="45845"/>
+		<borderitem edge="dne" item="45844"/>
+		<borderitem edge="dsw" item="40852"/>
+		<borderitem edge="dse" item="45842"/>
+	</border>
+
+	<border id="299"> -- new sand book --
+		<borderitem edge="n"   item="50473"/>
+		<borderitem edge="e"   item="50474"/>
+		<borderitem edge="s"   item="45481"/>
+		<borderitem edge="w"   item="50475"/>
+		<borderitem edge="cnw" item="45488"/>
+		<borderitem edge="cne" item="50478"/>
+		<borderitem edge="csw" item="50477"/>
+		<borderitem edge="cse" item="50476"/>
+		<borderitem edge="dnw" item="40501"/>
+		<borderitem edge="dne" item="50482"/>
+		<borderitem edge="dsw" item="45490"/>
+		<borderitem edge="dse" item="50480"/>
+	</border>
+
+	<border id="300"> -- new sand book2 --
+		<borderitem edge="n"   item="50379"/>
+		<borderitem edge="e"   item="40398"/>
+		<borderitem edge="s"   item="50378"/>
+		<borderitem edge="w"   item="50381"/>
+		<borderitem edge="cnw" item="50385"/>
+		<borderitem edge="cne" item="40402"/>
+		<borderitem edge="csw" item="50383"/>
+		<borderitem edge="cse" item="50382"/>
+		<borderitem edge="dnw" item="50389"/>
+		<borderitem edge="dne" item="50388"/>
+		<borderitem edge="dsw" item="40405"/>
+		<borderitem edge="dse" item="40404"/>
+	</border>
+
+	<border id="301"> -- candia grass --
+		<borderitem edge="n"   item="44794"/>
+		<borderitem edge="e"   item="44795"/>
+		<borderitem edge="s"   item="44793"/>
+		<borderitem edge="w"   item="39805"/>
+		<borderitem edge="cnw" item="44800"/>
+		<borderitem edge="cne" item="44799"/>
+		<borderitem edge="csw" item="44798"/>
+		<borderitem edge="cse" item="39806"/>
+		<borderitem edge="dnw" item="39813"/>
+		<borderitem edge="dne" item="39812"/>
+		<borderitem edge="dsw" item="37155"/>
+		<borderitem edge="dse" item="44801"/>
+	</border>
+
+	<border id="302"> -- candia brown tile --
+		<borderitem edge="n"   item="44815"/>
+		<borderitem edge="e"   item="39825"/>
+		<borderitem edge="s"   item="39823"/>
+		<borderitem edge="w"   item="39826"/>
+		<borderitem edge="cnw" item="39830"/>
+		<borderitem edge="cne" item="39829"/>
+		<borderitem edge="csw" item="44819"/>
+		<borderitem edge="cse" item="44818"/>
+		<borderitem edge="dnw" item="37178"/>
+		<borderitem edge="dne" item="44824"/>
+		<borderitem edge="dsw" item="44823"/>
+		<borderitem edge="dse" item="39831"/>
+	</border>
+
+	<border id="303"> -- candia white tile --
+		<borderitem edge="n"   item="45034"/>
+		<borderitem edge="e"   item="45036"/>
+		<borderitem edge="s"   item="40042"/>
+		<borderitem edge="w"   item="40044"/>
+		<borderitem edge="cnw" item="40046"/>
+		<borderitem edge="cne" item="45040"/>
+		<borderitem edge="csw" item="45038"/>
+		<borderitem edge="cse" item="45039"/>
+		<borderitem edge="dnw" item="40052"/>
+		<borderitem edge="dne" item="45044"/>
+		<borderitem edge="dsw" item="40050"/>
+		<borderitem edge="dse" item="45042"/>
+	</border>
+
+	<border id="304"> -- candia white tile2 --
+		<borderitem edge="n"   item="44836"/>
+		<borderitem edge="e"   item="37190"/>
+		<borderitem edge="s"   item="37188"/>
+		<borderitem edge="w"   item="39847"/>
+		<borderitem edge="cnw" item="37195"/>
+		<borderitem edge="cne" item="44841"/>
+		<borderitem edge="csw" item="44840"/>
+		<borderitem edge="cse" item="44839"/>
+		<borderitem edge="dnw" item="39855"/>
+		<borderitem edge="dne" item="39854"/>
+		<borderitem edge="dsw" item="39853"/>
+		<borderitem edge="dse" item="44843"/>
+	</border>
+
+	<border id="305"> -- candia white tile2 --
+		<borderitem edge="n"   item="44560"/>
+		<borderitem edge="e"   item="49553"/>
+		<borderitem edge="s"   item="49549"/>
+		<borderitem edge="w"   item="49554"/>
+		<borderitem edge="cnw" item="49558"/>
+		<borderitem edge="cne" item="49557"/>
+		<borderitem edge="csw" item="49556"/>
+		<borderitem edge="cse" item="49555"/>
+		<borderitem edge="dnw" item="44571"/>
+		<borderitem edge="dne" item="49561"/>
+		<borderitem edge="dsw" item="44569"/>
+		<borderitem edge="dse" item="39537"/>
+	</border>
+
+	<border id="306"> -- dark stone tile --
+		<borderitem edge="n"   item="19992"/>
+		<borderitem edge="e"   item="22327"/>
+		<borderitem edge="s"   item="19991"/>
+		<borderitem edge="w"   item="24984"/>
+		<borderitem edge="cnw" item="19998"/>
+		<borderitem edge="cne" item="22331"/>
+		<borderitem edge="csw" item="19996"/>
+		<borderitem edge="cse" item="22329"/>
+		<borderitem edge="dnw" item="20002"/>
+		<borderitem edge="dne" item="24991"/>
+		<borderitem edge="dsw" item="20000"/>
+		<borderitem edge="dse" item="22333"/>
+	</border>
+
+	<border id="307"> -- cracked marble floor --
+		<borderitem edge="n"   item="36001"/>
+		<borderitem edge="e"   item="36002"/>
+		<borderitem edge="s"   item="36000"/>
+		<borderitem edge="w"   item="36003"/>
+
+		<borderitem edge="cnw" item="36007"/>
+		<borderitem edge="cne" item="36006"/>
+		<borderitem edge="csw" item="36005"/>
+		<borderitem edge="cse" item="36004"/>
+		
+		<borderitem edge="dnw" item="36011"/>
+		<borderitem edge="dne" item="36010"/>
+		<borderitem edge="dsw" item="36009"/>
+		<borderitem edge="dse" item="36008"/>
+	</border>
+
+	<border id="308"> -- rotten blood mountain3 --
+		<borderitem edge="n"   item="38266"/>
+		<borderitem edge="e"   item="42949"/>
+		<borderitem edge="s"   item="42940"/>
+		<borderitem edge="w"   item="38267"/>
+		<borderitem edge="cnw" item="38271"/>
+		<borderitem edge="cne" item="38270"/>
+		<borderitem edge="csw" item="43311"/>
+		<borderitem edge="cse" item="42961"/>
+		<borderitem edge="dnw" item="38275"/>
+		<borderitem edge="dne" item="38274"/>
+		<borderitem edge="dsw" item="38273"/>
+		<borderitem edge="dse" item="38272"/>
+	</border>
+
+	<border id="309"> -- pitch black gap --
+		<borderitem edge="n"   item="33740"/>
+		<borderitem edge="e"   item="33741"/>
+		<borderitem edge="s"   item="33742"/>
+		<borderitem edge="w"   item="33743"/>
+		<borderitem edge="cnw" item="28432"/>
+		<borderitem edge="cne" item="28433"/>
+		<borderitem edge="csw" item="33746"/>
+		<borderitem edge="cse" item="33747"/>
+		<borderitem edge="dnw" item="33748"/>
+		<borderitem edge="dne" item="33749"/>
+		<borderitem edge="dsw" item="33750"/>
+		<borderitem edge="dse" item="33751"/>
+	</border>
+
+	<border id="310"> -- bridge green  --
+		<borderitem edge="n"   item="39049"/>
+		<borderitem edge="e"   item="39090"/>
+		<borderitem edge="s"   item="39042"/>
+		<borderitem edge="w"   item="39091"/>
+		<borderitem edge="cnw" item="39052"/>
+		<borderitem edge="cne" item="39053"/>
+		<borderitem edge="csw" item="39047"/>
+		<borderitem edge="cse" item="39048"/>
+	</border>
+
+	<border id="311"> -- bridge green2  --
+		<borderitem edge="n"   item="33777"/>
+		<borderitem edge="e"   item="39059"/>
+		<borderitem edge="s"   item="39088"/>
+		<borderitem edge="w"   item="39041"/>
+		<borderitem edge="cnw" item="39057"/>
+		<borderitem edge="cne" item="39058"/>
+		<borderitem edge="csw" item="39055"/>
+		<borderitem edge="cse" item="39056"/>
+	</border>
+
+	<border id="312"> -- candia bridge  --
+		<borderitem edge="n"   item="44852"/>
+		<borderitem edge="e"   item="39862"/>
+		<borderitem edge="s"   item="37203"/>
+		<borderitem edge="w"   item="44854"/>
+		<borderitem edge="cnw" item="39984"/>
+		<borderitem edge="cne" item="37210"/>
+		<borderitem edge="csw" item="44856"/>
+		<borderitem edge="cse" item="39864"/>
+	</border>
+</materials>
